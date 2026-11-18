@@ -15,8 +15,8 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://falconwebstudio.com/websites/tc-landscape-design-dix-hills/">
 <meta property="og:image" content="https://falconwebstudio.com/websites/tc-landscape-design-dix-hills/assets/hero-pool-turf-pergola-long-island.webp">
-<meta property="og:image:width" content="1600">
-<meta property="og:image:height" content="980">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,7 +50,7 @@
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Backyard Design" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lighting Design" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Front Yard Design" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landscape Services & Installation" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landscape & Gardening Services" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Construction Master Plans" } }
     ]
   }
@@ -135,12 +135,12 @@ section[id]{scroll-margin-top:80px}
 .site-header.solid{background:rgba(31,30,28,.93);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.08),0 6px 20px rgba(20,19,17,.25)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);height:84px;transition:height var(--t)}
 .site-header.solid .nav{height:70px}
-.brand{display:flex;align-items:center;gap:.8rem;color:#fff}
-.brand-mark{width:42px;height:42px;border:1px solid rgba(255,255,255,.45);border-radius:var(--r-s);display:grid;place-items:center;flex:0 0 auto;font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--gold-l);letter-spacing:.02em}
+.brand{display:flex;align-items:center;gap:.8rem;color:#fff;white-space:nowrap;flex:0 0 auto}
+.brand-logo{height:40px;width:auto;display:block;flex:0 0 auto}
 .brand-text{line-height:1.1}
 .brand-text b{font-family:var(--display);font-weight:600;font-size:1.12rem;letter-spacing:.01em;display:block;color:#fff}
 .brand-text span{font-family:var(--body);font-size:.66rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.72)}
-.nav-links{display:flex;align-items:center;gap:clamp(1.1rem,2.2vw,2.2rem)}
+.nav-links{display:flex;align-items:center;gap:clamp(.9rem,1.5vw,1.6rem)}
 .nav-links a{font-size:.92rem;font-weight:500;letter-spacing:.01em;color:rgba(255,255,255,.84);transition:color var(--t);position:relative;padding-block:.4rem;white-space:nowrap}
 .nav-links a:hover{color:#fff}
 .nav-right{display:flex;align-items:center;gap:var(--s3)}
@@ -264,16 +264,38 @@ section[id]{scroll-margin-top:80px}
 
 /* ---------- about ---------- */
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,5vw,5rem);align-items:center}
-.about-media img{border-radius:var(--r-l);box-shadow:var(--sh-3);aspect-ratio:4/5;object-fit:cover;width:100%}
+.about-media img{border-radius:var(--r-l);box-shadow:var(--sh-3);aspect-ratio:3/2;object-fit:cover;width:100%}
+.about-media img.portrait{aspect-ratio:4/5}
 .about-copy h2{margin-top:var(--s3);max-width:16ch}
 .about-copy p{color:var(--ink-2);font-size:1.04rem}
 .about-copy p+p{margin-top:var(--s3)}
 .about-copy .lead-p{margin-top:var(--s4);color:var(--ink);font-size:1.08rem}
 .about-tag{font-family:var(--display);font-weight:600;font-size:clamp(1.35rem,2.3vw,1.85rem);line-height:1.25;letter-spacing:-.012em;margin-top:var(--s4);color:var(--ink);max-width:24ch}
-.about-bio{display:flex;gap:1rem;align-items:center;margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line)}
-.about-bio .av{width:52px;height:52px;border-radius:var(--r-pill);background:var(--char);color:var(--gold-l);display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:1.05rem;flex:0 0 auto}
-.about-bio b{display:block;font-weight:600}
-.about-bio span{font-size:.9rem;color:var(--ink-3)}
+.bio{margin-top:var(--s7);padding-top:var(--s6);border-top:1px solid var(--line)}
+.bio-head h3{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-top:var(--s3)}
+.bio-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.5rem,4vw,4rem);margin-top:var(--s5);align-items:start}
+.bio-copy p{color:var(--ink-2);font-size:1.02rem}
+.bio-copy p+p{margin-top:var(--s3)}
+.bio-phil{list-style:none;border-top:1px solid var(--line)}
+.bio-phil li{padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.bio-phil b{display:block;font-family:var(--display);font-weight:600;font-size:1.05rem;margin-bottom:.2rem}
+.bio-phil span{font-size:.93rem;color:var(--ink-2)}
+
+/* ---------- landscape & gardening ---------- */
+.gard-head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s4);flex-wrap:wrap;margin-bottom:var(--s5)}
+.gard-head h2{margin-top:var(--s3);max-width:16ch}
+.gard-head .lede{margin-top:var(--s3)}
+.gard-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(1.5rem,4vw,4rem);align-items:start}
+.gard-media{display:grid;gap:var(--s3)}
+.gard-media img{border-radius:var(--r-l);box-shadow:var(--sh-2);width:100%;object-fit:cover}
+.gard-media img.tall{aspect-ratio:4/5}
+.gard-media img.wide{aspect-ratio:3/2}
+.gard-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 var(--s4)}
+.gard-list li{padding:var(--s3) 0;border-top:1px solid var(--line)}
+.gard-list b{display:block;font-family:var(--display);font-weight:600;font-size:1.08rem;margin-bottom:.25rem}
+.gard-list span{font-size:.95rem;color:var(--ink-2)}
+.gard-phil{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line);color:var(--ink-2);max-width:none;font-size:1.02rem}
+.gard-phil b{color:var(--ink)}
 
 /* ---------- proof (reviews slider) ---------- */
 .proof{background:var(--paper-2)}
@@ -386,13 +408,15 @@ html:not(.js) .reveal{opacity:1;transform:none}
 .reveal.in{opacity:1;transform:none}
 
 /* ---------- responsive ---------- */
-@media (max-width:1100px){
+@media (max-width:1180px){
   .nav-links{display:none}
 }
 @media (max-width:1024px){
   .intro-grid{grid-template-columns:1fr;gap:var(--s5)}
   .panel{grid-template-columns:1fr;gap:var(--s4)}
   .about-grid{grid-template-columns:1fr;gap:var(--s5)}
+  .bio-grid{grid-template-columns:1fr}
+  .gard-grid{grid-template-columns:1fr}
   .about-media img{aspect-ratio:3/2;max-height:460px}
   .contact-grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;gap:var(--s5) var(--s4)}
@@ -416,6 +440,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
   .foot-top{grid-template-columns:1fr;gap:var(--s5)}
   .proof-cta{flex-direction:column;align-items:flex-start}
   .panel ul{grid-template-columns:1fr}
+  .gard-list{grid-template-columns:1fr}
   .frow{grid-template-columns:1fr}
   .hero-trust{gap:.5rem 1.2rem}
 }
@@ -431,14 +456,15 @@ html:not(.js) .reveal{opacity:1;transform:none}
 <header class="site-header" id="siteHeader">
   <div class="container nav">
     <a class="brand" href="#top" aria-label="T and C Landscape Design — home">
-      <span class="brand-mark" aria-hidden="true">TC</span>
+      <img class="brand-logo" src="assets/tc-logo.png" alt="" width="86" height="44" decoding="async">
       <span class="brand-text"><b>T&amp;C</b><span>Landscape Design</span></span>
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#work">The Work</a>
       <a href="#videos">Walkthroughs</a>
-      <a href="#process">How it works</a>
+      <a href="#process">Process</a>
       <a href="#services">Services</a>
+      <a href="#gardening">Gardening</a>
       <a href="#about">About</a>
       <a href="#reviews">Reviews</a>
     </nav>
@@ -458,7 +484,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
 <!-- mobile drawer -->
 <div class="drawer" id="drawer" aria-hidden="true">
   <div class="container drawer-top">
-    <span class="brand"><span class="brand-mark" aria-hidden="true">TC</span><span class="brand-text"><b>T&amp;C</b><span>Landscape Design</span></span></span>
+    <span class="brand"><img class="brand-logo" src="assets/tc-logo.png" alt="" width="86" height="44" decoding="async"><span class="brand-text"><b>T&amp;C</b><span>Landscape Design</span></span></span>
     <button class="drawer-close" id="drawerClose" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
   </div>
   <nav class="container" aria-label="Mobile" style="display:flex;flex-direction:column">
@@ -466,6 +492,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
     <a class="dl" href="#videos">Walkthroughs</a>
     <a class="dl" href="#process">How it works</a>
     <a class="dl" href="#services">Services</a>
+    <a class="dl" href="#gardening">Gardening</a>
     <a class="dl" href="#about">About</a>
     <a class="dl" href="#reviews">Reviews</a>
     <a class="dl" href="#start">Contact</a>
@@ -479,12 +506,12 @@ html:not(.js) .reveal{opacity:1;transform:none}
   <!-- ===================== HERO ===================== -->
   <section class="hero">
     <div class="hero-media">
-      <img src="assets/hero-pool-turf-pergola-long-island.webp" alt="Backyard pool, turf lawn and cedar pergola we designed and built on Long Island, NY, at dusk" width="1600" height="980" fetchpriority="high" decoding="async">
+      <img src="assets/hero-pool-turf-pergola-long-island.webp" alt="Backyard pool, spa, turf lawn and covered pavilion we designed and built on Long Island, NY, at dusk" width="1920" height="1200" fetchpriority="high" decoding="async">
     </div>
     <div class="container hero-inner">
       <span class="hero-rating"><span class="stars">★★★★★</span> 4.9 from 47 reviews on Google</span>
       <h1>Outdoor living, designed before a single stone is set.</h1>
-      <p class="lede">A Long Island–based landscape design-build studio specializing in high-end 3D renderings, complete property master planning, and custom landscape design. We thoughtfully design every detail — from planting and outdoor lighting to pools, patios, and outdoor living spaces — allowing you to experience your property in stunning detail before construction begins.</p>
+      <p class="lede">A Long Island–based landscape design-build studio specializing in high-end 3D renderings, complete property master planning, and custom landscape design and installation. We thoughtfully design every detail — from planting and outdoor lighting to pools, patios, and outdoor living spaces — allowing you to experience your property in stunning detail from start to finish.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#start">Start your design</a>
         <a class="btn btn-light" href="#work">See the work</a>
@@ -528,42 +555,53 @@ html:not(.js) .reveal{opacity:1;transform:none}
       </div>
 
       <div class="work-grid">
-        <!-- Row 1 — 4+4+4 -->
-        <button class="tile w4 reveal" data-i="0" aria-label="View larger: Entry lighting and walkway">
+        <button class="tile w4 reveal" data-i="0" aria-label="View larger: Pool, spa and pavilion at dusk">
+          <img src="assets/pool-pavilion-dusk-shinnecock.webp" alt="Pool, spa and covered pavilion lit at dusk beside a shingled home, with loungers on the turf" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Pool, spa &amp; pavilion at dusk</span><span class="cap-p">Pool · Backyard</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w4 reveal" data-i="1" aria-label="View larger: Circular fire-pit court, lit for the evening">
+          <img src="assets/firepit-court-modern-night.webp" alt="Circular sunken fire-pit court with built-in seating, lit at night in front of a modern home" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Circular fire-pit court, lit for the evening</span><span class="cap-p">Fire feature · Hardscape</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w4 reveal" data-i="2" aria-label="View larger: Estate entry drive and landscape lighting">
+          <img src="assets/estate-drive-landscape-lighting.webp" alt="Entry drive and formal plantings of a white colonial estate with landscape lighting at dusk" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Estate entry drive &amp; landscape lighting</span><span class="cap-p">Old Westbury · Lighting</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w7 reveal" data-i="3" aria-label="View larger: Pool with sheer-descent water wall">
+          <img src="assets/pool-sheer-descent-night.webp" alt="Pool with a raised water wall, sheer-descent spouts and fire bowls, lit blue at night" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Pool with sheer-descent water wall</span><span class="cap-p">Merrick · Pool</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w5 reveal" data-i="4" aria-label="View larger: Pavilion kitchen, fireplace and TV wall">
+          <img src="assets/pavilion-outdoor-kitchen-fireplace.webp" alt="Covered pavilion with stone fireplace, TV wall, outdoor kitchen and lounge seating" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Pavilion kitchen, fireplace &amp; TV wall</span><span class="cap-p">Backyard · Outdoor kitchen</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w4 reveal" data-i="5" aria-label="View larger: New-construction master plan, installed">
+          <img src="assets/new-construction-aerial-dusk.webp" alt="Drone view at dusk of a newly built home with new lawn, plantings, walkway and landscape lighting" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">New-construction master plan, installed</span><span class="cap-p">New construction · Full property</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w4 reveal" data-i="6" aria-label="View larger: Layered planting along a lit stone path">
+          <img src="assets/path-lighting-plantings-modern.webp" alt="Layered plantings and a lit stone path beside a modern home at dusk" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Layered planting along a lit stone path</span><span class="cap-p">Planting · Lighting</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w4 reveal" data-i="7" aria-label="View larger: Formal front-yard planting at a colonial estate">
+          <img src="assets/estate-front-formal-planting.webp" alt="Front of a white colonial estate with symmetric formal foundation plantings" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Formal front-yard planting at a colonial estate</span><span class="cap-p">Old Westbury · Front yard</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w5 reveal" data-i="8" aria-label="View larger: Pavilion, fire pit and planted walls">
+          <img src="assets/pavilion-firepit-dusk.webp" alt="Covered pavilion, square fire pit and planted stone walls at dusk" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Pavilion, fire pit &amp; planted walls</span><span class="cap-p">Backyard · Fire feature</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w7 reveal" data-i="9" aria-label="View larger: Whole-property lighting, from above">
+          <img src="assets/whole-property-lighting-aerial.webp" alt="Drone view at dusk of a home, pool and gardens with the landscape lighting we designed" width="1440" height="960" loading="lazy" decoding="async">
+          <figcaption><span><span class="cap-t">Whole-property lighting, from above</span><span class="cap-p">Lighting · Full property</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+        </button>
+        <button class="tile w6 reveal" data-i="10" aria-label="View larger: Entry lighting and walkway">
           <img src="assets/entry-walk-architectural-lighting.webp" alt="Brick colonial entry with columns, uplighting and a stone walkway we designed" width="1200" height="800" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Entry lighting &amp; walkway</span><span class="cap-p">Front Yard · Lighting</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
+          <figcaption><span><span class="cap-t">Entry lighting &amp; walkway</span><span class="cap-p">Front yard · Lighting</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
         </button>
-        <button class="tile w4 reveal" data-i="1" aria-label="View larger: Outdoor kitchen and turf lawn">
-          <img src="assets/outdoor-kitchen-turf-lawn.webp" alt="Outdoor kitchen and bar beside a turf lawn with string lighting we designed and built" width="1200" height="800" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Outdoor kitchen &amp; turf lawn</span><span class="cap-p">Backyard · Design-Build</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
-        </button>
-        <button class="tile w4 reveal" data-i="2" aria-label="View larger: Formal front-yard planting design">
-          <img src="assets/front-yard-formal-planting.webp" alt="Colonial home front yard with symmetric foundation planting we designed" width="1200" height="800" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Formal front-yard planting</span><span class="cap-p">Front Yard · Design</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
-        </button>
-
-        <!-- Row 2 — 7+5 showpieces -->
-        <button class="tile w7 reveal" data-i="3" aria-label="View larger: Pool and patio lighting design">
-          <img src="assets/pool-patio-night-lighting.webp" alt="Night view of a pool and stone patio with accent lighting we designed" width="1200" height="800" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Pool, patio &amp; accent lighting</span><span class="cap-p">Pool · Lighting</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
-        </button>
-        <button class="tile w5 reveal" data-i="4" aria-label="View larger: Fire table on a paver patio">
-          <img src="assets/fire-table-paver-patio.webp" alt="Linear fire table on a wood-look paver patio we built" width="1200" height="800" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Fire table, paver patio</span><span class="cap-p">Patio · Fire Feature</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
-        </button>
-
-        <!-- Row 3 — 4+4+4 -->
-        <button class="tile w4 reveal" data-i="5" aria-label="View larger: Pool, spa and cabana, aerial view">
+        <button class="tile w6 reveal" data-i="11" aria-label="View larger: Pool, spa and cabana">
           <img src="assets/pool-spa-cabana-aerial.webp" alt="Aerial view of a backyard pool, spa and cabana structure we designed" width="1200" height="800" loading="lazy" decoding="async">
           <figcaption><span><span class="cap-t">Pool, spa &amp; cabana</span><span class="cap-p">Backyard · Pool</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
-        </button>
-        <button class="tile w4 reveal" data-i="6" aria-label="View larger: Firepit patio beside the pool">
-          <img src="assets/firepit-pool-patio-dusk.webp" alt="Stone firepit patio beside a pool at dusk we designed and built" width="1200" height="800" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Firepit patio, poolside</span><span class="cap-p">Backyard · Fire Feature</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
-        </button>
-        <button class="tile w4 reveal" data-i="7" aria-label="View larger: Whole-property lighting from above">
-          <img src="assets/whole-property-lighting-aerial.webp" alt="Drone view at dusk of a home, pool and gardens with the landscape lighting we designed" width="1440" height="960" loading="lazy" decoding="async">
-          <figcaption><span><span class="cap-t">Whole-property lighting, from above</span><span class="cap-p">Lighting · Full Property</span></span><span class="cap-x" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h6v6M21 3l-9 9M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></span></figcaption>
         </button>
       </div>
       <p class="work-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg> Our own project photos, from our own portfolio.</p>
@@ -647,12 +685,12 @@ html:not(.js) .reveal{opacity:1;transform:none}
         <button class="tab" role="tab" id="tab-backyard" aria-selected="false" aria-controls="panel-backyard" type="button" tabindex="-1">Backyard</button>
         <button class="tab" role="tab" id="tab-lighting" aria-selected="false" aria-controls="panel-lighting" type="button" tabindex="-1">Lighting</button>
         <button class="tab" role="tab" id="tab-front" aria-selected="false" aria-controls="panel-front" type="button" tabindex="-1">Front yard</button>
-        <button class="tab" role="tab" id="tab-landscape" aria-selected="false" aria-controls="panel-landscape" type="button" tabindex="-1">Landscape services</button>
+        <button class="tab" role="tab" id="tab-landscape" aria-selected="false" aria-controls="panel-landscape" type="button" tabindex="-1">Landscape &amp; gardening</button>
         <button class="tab" role="tab" id="tab-newbuild" aria-selected="false" aria-controls="panel-newbuild" type="button" tabindex="-1">New construction</button>
       </div>
 
       <div class="panel" id="panel-property" role="tabpanel" aria-labelledby="tab-property">
-        <img src="assets/hero-pool-turf-pergola-long-island.webp" alt="Backyard pool, turf lawn and cedar pergola designed as one plan" width="1600" height="980" loading="lazy" decoding="async">
+        <img src="assets/hero-pool-turf-pergola-long-island.webp" alt="Backyard pool, turf lawn and cedar pergola designed as one plan" width="1920" height="1200" loading="lazy" decoding="async">
         <div>
           <span class="ci">01</span>
           <h3>Complete property design</h3>
@@ -672,7 +710,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
         </div>
       </div>
       <div class="panel" id="panel-backyard" role="tabpanel" aria-labelledby="tab-backyard" hidden>
-        <img src="assets/outdoor-kitchen-turf-lawn.webp" alt="Outdoor kitchen and bar beside a turf lawn with string lighting" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="assets/pavilion-outdoor-kitchen-fireplace.webp" alt="Covered pavilion with stone fireplace, outdoor kitchen and lounge seating" width="1600" height="1067" loading="lazy" decoding="async">
         <div>
           <span class="ci">03</span>
           <h3>Backyard design</h3>
@@ -682,7 +720,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
         </div>
       </div>
       <div class="panel" id="panel-lighting" role="tabpanel" aria-labelledby="tab-lighting" hidden>
-        <img src="assets/entry-walk-architectural-lighting.webp" alt="Brick colonial entry with columns and uplighting at night" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="assets/estate-drive-landscape-lighting.webp" alt="Estate entry drive and formal plantings lit by landscape lighting at dusk" width="1600" height="1067" loading="lazy" decoding="async">
         <div>
           <span class="ci">04</span>
           <h3>Lighting design</h3>
@@ -692,7 +730,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
         </div>
       </div>
       <div class="panel" id="panel-front" role="tabpanel" aria-labelledby="tab-front" hidden>
-        <img src="assets/front-yard-formal-planting.webp" alt="Colonial home front yard with symmetric foundation planting" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="assets/estate-front-formal-planting.webp" alt="Front of a colonial estate with symmetric formal foundation plantings" width="1600" height="1067" loading="lazy" decoding="async">
         <div>
           <span class="ci">05</span>
           <h3>Front yard design</h3>
@@ -702,50 +740,109 @@ html:not(.js) .reveal{opacity:1;transform:none}
         </div>
       </div>
       <div class="panel" id="panel-landscape" role="tabpanel" aria-labelledby="tab-landscape" hidden>
-        <img src="assets/firepit-pool-patio-dusk.webp" alt="Lush planting around a pool, spa and firepit patio at dusk" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="assets/path-lighting-plantings-modern.webp" alt="Layered plantings and a lit stone path beside a modern Long Island home" width="1600" height="1067" loading="lazy" decoding="async">
         <div>
           <span class="ci">06</span>
-          <h3>Landscape services &amp; installation</h3>
-          <p>Installation and upkeep by the same team that designs it — so the beds and planting stay the way the plan intended, season after season.</p>
+          <h3>Landscape &amp; gardening services</h3>
+          <p>Professional landscape and gardening care focused on maintaining the beauty, health, and long-term value of your property &mdash; by the same team that designed it.</p>
           <ul>
-            <li>Landscape bed maintenance</li>
-            <li>Pruning and trimming</li>
-            <li>Plantings</li>
-            <li>Mulching</li>
-            <li>Annual flower install</li>
+            <li>Landscape &amp; garden bed maintenance</li>
+            <li>Tree, shrub &amp; hedge pruning</li>
+            <li>Seasonal plantings &amp; annual flowers</li>
+            <li>Mulching &amp; bed preparation</li>
+            <li>Spring &amp; fall cleanups</li>
+            <li>Estate &amp; property gardening programs</li>
           </ul>
           <a class="btn btn-primary" href="#start">Start your design</a>
+          <a class="btn btn-ghost" href="#gardening" style="margin-left:.6rem">See all gardening services</a>
         </div>
       </div>
       <div class="panel" id="panel-newbuild" role="tabpanel" aria-labelledby="tab-newbuild" hidden>
-        <img src="assets/pool-spa-cabana-aerial.webp" alt="Aerial view of a new home's pool, spa and cabana designed with the architecture" width="1200" height="800" loading="lazy" decoding="async">
+        <img src="assets/new-construction-aerial-dusk.webp" alt="Drone view at dusk of a newly built Long Island home with its new lawn, plantings, walkway and landscape lighting" width="1600" height="1067" loading="lazy" decoding="async">
         <div>
           <span class="ci">07</span>
           <h3>New construction</h3>
-          <p>Full master plans for new-construction homes — the landscape, hardscape, pool and lighting designed with the architecture from the start, and rendered in 3D so homeowners, builders and contractors are looking at the same picture before the first truck arrives.</p>
-          <div class="cap-tags"><span>Master plans</span><span>3D renderings</span><span>Builder &amp; architect coordination</span></div>
+          <p>Full master plans for new-construction homes, designed with the architecture from day one. We lay out the landscape, hardscape, pool and lighting while the house is still on paper, then render it in 2D and 3D &mdash; so the homeowner, builder and contractors are all looking at the same picture before the first truck arrives.</p>
+          <ul>
+            <li>See the finished property before construction begins</li>
+            <li>One set of visuals for homeowner, builder and architect</li>
+            <li>Layout, materials and budget settled up front</li>
+            <li>Installed by the same team that drew the plan</li>
+          </ul>
+          <div class="cap-tags"><span>Master plans</span><span>2D &amp; 3D renderings</span><span>Builder &amp; architect coordination</span></div>
           <a class="btn btn-primary" href="#start">Start your design</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ===================== LANDSCAPE & GARDENING ===================== -->
+  <section class="section paper-2" id="gardening">
+    <div class="container">
+      <div class="gard-head">
+        <div>
+          <span class="label label-row">After the build</span>
+          <h2>Landscape &amp; Gardening Services</h2>
+          <p class="lede">At T&amp;C Landscape Design, we provide professional landscape and gardening services focused on maintaining the beauty, health, and long-term value of your property. Our approach emphasizes proper horticultural practices, detailed care, and exceptional attention to detail.</p>
+        </div>
+        <a class="btn btn-primary" href="#start">Ask about a care program</a>
+      </div>
+      <div class="gard-grid">
+        <div class="gard-media reveal">
+          <img class="tall" src="assets/formal-planting-detail.webp" alt="Close view of layered formal plantings and flowering shrubs along the entry of a colonial estate" width="1200" height="1600" loading="lazy" decoding="async">
+          <img class="wide" src="assets/estate-front-formal-planting.webp" alt="Front of a white colonial estate with symmetric formal foundation plantings" width="1600" height="1067" loading="lazy" decoding="async">
+        </div>
+        <ul class="gard-list reveal">
+          <li><b>Landscape Maintenance</b><span>Customized seasonal and monthly property care.</span></li>
+          <li><b>Professional Gardening</b><span>Hands-on garden care focused on plant health, appearance, and longevity.</span></li>
+          <li><b>Tree &amp; Shrub Pruning</b><span>Selective pruning, shaping, and removal of dead or damaged growth.</span></li>
+          <li><b>Garden Bed Maintenance</b><span>Weeding, cultivating, edging, and maintaining clean, defined planting beds.</span></li>
+          <li><b>Seasonal Plantings</b><span>Design and installation of annual flowers, perennials, and seasonal displays.</span></li>
+          <li><b>Mulching &amp; Bed Preparation</b><span>Premium mulch installation, soil preparation, and bed restoration.</span></li>
+          <li><b>Plant Health Management</b><span>Monitoring plant conditions, identifying concerns, and recommending appropriate care.</span></li>
+          <li><b>Hedge &amp; Ornamental Shrub Care</b><span>Precision trimming and shaping to maintain structure and natural beauty.</span></li>
+          <li><b>Landscape Enhancements</b><span>Plant replacements, garden renovations, and improvements to existing landscapes.</span></li>
+          <li><b>Spring &amp; Fall Cleanups</b><span>Comprehensive seasonal garden preparation, debris removal, and landscape care.</span></li>
+          <li><b>Estate &amp; Property Gardening</b><span>Personalized maintenance programs for luxury residential properties.</span></li>
+        </ul>
+      </div>
+      <p class="gard-phil reveal"><b>Our philosophy:</b> We believe exceptional landscapes require more than routine maintenance. Our gardening services combine horticultural knowledge, skilled craftsmanship, and thoughtful attention to every plant, ensuring your landscape continues to mature beautifully year after year.</p>
+    </div>
+  </section>
+
   <!-- ===================== ABOUT ===================== -->
-  <section class="section paper-2" id="about">
+  <section class="section" id="about">
     <div class="container about-grid">
       <div class="about-media reveal">
-        <img src="assets/cedar-cabana-detail.webp" alt="Cedar cabana and pergola detail on a project we designed and built" width="1200" height="789" loading="lazy" decoding="async">
+        <img src="assets/pool-spa-evening-modern.webp" alt="Pool, spa and stone patio we designed and built, lit in the evening beside a modern home" width="1600" height="1067" loading="lazy" decoding="async">
       </div>
       <div class="about-copy reveal">
         <span class="label label-row">About T&amp;C</span>
         <h2>Designed before it's built. Built around the way you live.</h2>
         <p class="lead-p">Every great project starts with a plan. Before construction begins, we design your property in detailed 3D, allowing you to experience the space before it becomes a reality. Walk through your future pool, patio, outdoor kitchen, landscaping, lighting, and entertainment areas, make adjustments, and see how every element works together before we ever break ground.</p>
         <p>With decades of hands-on experience in landscape design and construction, our team understands how to balance hardscape, planting, lighting, architecture, and functionality to create outdoor spaces that are both beautiful and built for the way you live.</p>
-        <p>Whether you're refreshing the front of your home or completely reimagining your backyard, our goal is to create a space that feels like a natural extension of your home — a private setting where you can entertain, unwind, and enjoy the outdoors for years to come.</p>
-        <div class="about-bio">
-          <span class="av" aria-hidden="true">JC</span>
-          <div><b>Jason Chierchie, owner &amp; lead designer</b><span>Over three decades in landscape design and construction. Clean geometry, balanced symmetry, timeless materials.</span></div>
+        <p>Whether you're refreshing the front of your home or completely reimagining your backyard, our goal is to create a space that feels like a natural extension of your home &mdash; a private setting where you can entertain, unwind, and enjoy the outdoors for years to come.</p>
+      </div>
+    </div>
+    <div class="container bio reveal">
+      <div class="bio-head">
+        <span class="label label-row">Meet the designer</span>
+        <h3>Jason Chierchie, owner &amp; lead designer</h3>
+      </div>
+      <div class="bio-grid">
+        <div class="bio-copy">
+          <p>For over three decades, Jason Chierchie has been immersed in the world of landscape design, construction, and outdoor living. Growing up in a family business rooted in the trades, he developed an early understanding of craftsmanship, hard work, and thoughtful design. What began as hands-on experience evolved into a lifelong passion for creating outdoor spaces that feel intentional, refined, and built to last.</p>
+          <p>Today, Jason is the owner and lead designer of T&amp;C Landscape Design Inc., a Long Island&ndash;based firm specializing in luxury outdoor environments, full-property masterplans, and high-end architectural renderings. His work spans Hamptons estates, modern new-construction homes, and classic suburban properties &mdash; yet his philosophy remains consistent: clean geometry, balanced symmetry, timeless materials, and an elevated lifestyle-driven approach.</p>
+          <p>With nearly three decades of hands-on landscaping experience, Jason has developed a deep understanding of plant selection, horticulture, grading, drainage, and outdoor functionality. His landscape designs extend far beyond New York, with completed and ongoing projects across the country, including coastal, desert, mountain, and cold-climate environments.</p>
+          <p>With a Bachelor&rsquo;s Degree in Economics and an Associate Degree in Business, Jason brings a rare mix of creativity and analytical skill to every project. Clients value him not just as a designer, but as a strategic partner &mdash; someone who understands how each design decision impacts value, cost, efficiency, and long-term planning.</p>
         </div>
+        <ul class="bio-phil">
+          <li><b>Precise geometry &amp; symmetry</b><span>Every layout begins with proportion and flow.</span></li>
+          <li><b>Function first, luxury always</b><span>A space must work before it can look beautiful.</span></li>
+          <li><b>Timeless materials</b><span>Chosen to elevate the space and endure.</span></li>
+          <li><b>Low-voltage lighting expertise</b><span>Creates warm, welcoming nighttime environments.</span></li>
+          <li><b>Realistic 2D/3D renderings</b><span>Help clients visualize their space with clarity and confidence.</span></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -852,7 +949,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
               <button class="chip" type="button" aria-pressed="false">Backyard</button>
               <button class="chip" type="button" aria-pressed="false">Front yard &amp; entry</button>
               <button class="chip" type="button" aria-pressed="false">Lighting</button>
-              <button class="chip" type="button" aria-pressed="false">Landscape services</button>
+              <button class="chip" type="button" aria-pressed="false">Landscape &amp; gardening</button>
               <button class="chip" type="button" aria-pressed="false">New construction</button>
               <button class="chip" type="button" aria-pressed="false">Not sure yet</button>
             </div>
@@ -921,7 +1018,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
     <div class="foot-top">
       <div class="foot-brand">
         <a class="brand" href="#top" aria-label="T and C Landscape Design">
-          <span class="brand-mark" aria-hidden="true">TC</span>
+          <img class="brand-logo" src="assets/tc-logo.png" alt="" width="86" height="44" decoding="async">
           <span class="brand-text"><b>T&amp;C</b><span>Landscape Design</span></span>
         </a>
         <p>A Long Island design-build studio for complete outdoor living — pools, patios, planting, lighting and full-property master plans, designed in 3D, then built by one team.</p>
@@ -932,6 +1029,7 @@ html:not(.js) .reveal{opacity:1;transform:none}
           <li><a href="#work">The Work</a></li>
           <li><a href="#videos">Walkthroughs</a></li>
           <li><a href="#services">Services</a></li>
+          <li><a href="#gardening">Gardening</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#reviews">Reviews</a></li>
         </ul>
