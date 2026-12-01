@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/sharp-cuts-lawn-care-kankakee/sitemap.xml
