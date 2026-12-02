@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconwebstudio.com/websites/hercules-landscaping-hyannis/sitemap.xml
