@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/joshs-quality-lawn-care-calhoun/sitemap.xml
