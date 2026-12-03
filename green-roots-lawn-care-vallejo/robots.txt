@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/green-roots-lawn-care-vallejo/sitemap.xml
