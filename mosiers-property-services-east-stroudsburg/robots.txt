@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/mosiers-property-services-east-stroudsburg/sitemap.xml

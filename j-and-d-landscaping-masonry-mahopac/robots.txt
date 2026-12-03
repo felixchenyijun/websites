@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconwebstudio.com/websites/j-and-d-landscaping-masonry-mahopac/sitemap.xml
