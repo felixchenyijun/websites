@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconwebstudio.com/websites/picture-perfect-lawn-landscaping-fishers/sitemap.xml
