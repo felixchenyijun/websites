@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconwebstudio.com/websites/agreen-landscape-new-bedford/sitemap.xml

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconwebstudio.com/websites/braves-masonry-landscaping-hyannis/sitemap.xml
