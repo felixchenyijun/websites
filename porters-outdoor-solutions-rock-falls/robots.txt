@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/porters-outdoor-solutions-rock-falls/sitemap.xml
