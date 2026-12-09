@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/lynns-shaky-razor-idaho-falls/sitemap.xml
