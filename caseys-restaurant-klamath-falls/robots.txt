@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/caseys-restaurant-klamath-falls/sitemap.xml
