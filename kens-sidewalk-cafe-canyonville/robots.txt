@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/kens-sidewalk-cafe-canyonville/sitemap.xml
