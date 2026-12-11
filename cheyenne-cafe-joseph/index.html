@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheyenne Cafe | Breakfast &amp; Lunch on Main St, Joseph, OR</title>
+<meta name="description" content="Cheyenne Cafe, 209 Main St in Joseph, Oregon: breakfast and lunch every day 6 AM to 2 PM. Biscuits and gravy, omelettes, burgers and soup made from scratch. Call (541) 432-6300.">
+<link rel="canonical" href="https://falconwebstudio.com/websites/cheyenne-cafe-joseph/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cheyenne Cafe — Breakfast &amp; Lunch in Joseph, Oregon">
+<meta property="og:description" content="Good home cookin' on Main Street. Open every day 6 AM – 2 PM. Call (541) 432-6300.">
+<meta property="og:url" content="https://falconwebstudio.com/websites/cheyenne-cafe-joseph/">
+<meta property="og:image" content="https://falconwebstudio.com/websites/cheyenne-cafe-joseph/assets/og-cheyenne-cafe-joseph.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://falconwebstudio.com/websites/cheyenne-cafe-joseph/assets/og-cheyenne-cafe-joseph.jpg">
+<meta name="theme-color" content="#2b3036">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sancreek&family=Libre+Franklin:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Cheyenne Cafe",
+  "servesCuisine": "American",
+  "url": "https://falconwebstudio.com/websites/cheyenne-cafe-joseph/",
+  "image": "https://falconwebstudio.com/websites/cheyenne-cafe-joseph/assets/cheyenne-cafe-storefront-main-st-joseph.jpg",
+  "telephone": "+1-541-432-6300",
+  "hasMenu": "https://falconwebstudio.com/websites/cheyenne-cafe-joseph/#menu",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "209 Main St",
+    "addressLocality": "Joseph",
+    "addressRegion": "OR",
+    "postalCode": "97846",
+    "addressCountry": "US"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": 45.3541437, "longitude": -117.2301326},
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "06:00",
+    "closes": "14:00"
+  }],
+  "sameAs": ["https://www.facebook.com/p/Cheyenne-Cafe-100063782553523/"]
+}
+</script>
+<style>
+:root{
+  --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--s6:4rem;--s7:6rem;--s8:8rem;
+  --section-y:clamp(3.5rem,8vw,7.5rem);
+  --hero-y:clamp(3rem,7vw,6rem);
+  --container:75rem;
+  --measure:62ch;
+  --h1:clamp(2.1rem,5.2vw,3.6rem);
+  --h2:clamp(1.7rem,3.4vw,2.5rem);
+  --h3:1.25rem;
+  --body:1.0625rem;
+  --small:.875rem;
+  /* palette taken from the storefront + sign */
+  --ink:#24282d;        /* slate roof */
+  --ink-2:#4f555c;
+  --ink-3:#7b8188;
+  --line:#d6cfc2;
+  --paper:#efeae1;      /* board-and-batten siding */
+  --paper-2:#e4ddd0;
+  --card:#fbf9f5;       /* sign board white */
+  --brand:#3e6c9b;      /* sign border blue */
+  --brand-d:#2b4c6f;
+  --cedar:#a8542a;      /* cedar trim, CTA accent */
+  --cedar-d:#8a4220;
+  --gold:#ecc25c;       /* sign lettering, wordmark only */
+  --r-s:4px;--r-m:10px;--r-l:18px;--r-pill:999px;
+  --sh-1:0 1px 2px rgba(30,30,30,.07);
+  --sh-2:0 2px 4px rgba(30,30,30,.06),0 6px 14px rgba(30,30,30,.06);
+  --sh-3:0 6px 12px rgba(30,30,30,.08),0 18px 36px rgba(30,30,30,.10);
+  --t:180ms cubic-bezier(.2,.6,.2,1);
+  --display:"Sancreek",Georgia,serif;
+  --sans:"Libre Franklin",system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-size:var(--body);line-height:1.55;color:var(--ink);background:var(--paper);padding-bottom:0}
+img{max-width:100%;height:auto;display:block}
+figure{margin:0}
+a{color:var(--brand-d)}
+p{max-width:var(--measure);margin:0 0 var(--s2)}
+h1,h2,h3{line-height:1.1;margin:0}
+.wrap{max-width:75rem;margin:0 auto;padding:0 1.25rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem 1rem;z-index:99}
+
+/* boards texture: vertical board-and-batten like their siding */
+.boards{background-color:var(--paper);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,0) 0 62px,rgba(60,50,40,.07) 62px 64px,rgba(255,255,255,.35) 64px 66px,rgba(0,0,0,0) 66px 128px)}
+
+/* header */
+.top{position:sticky;top:0;z-index:30;background:var(--ink);color:#f3efe8;border-bottom:3px solid var(--brand)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.mark{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:inherit;min-width:0}
+.mark svg{flex:none}
+.mark span{font-family:var(--display);font-size:1.35rem;color:var(--gold);text-shadow:2px 2px 0 #111417;letter-spacing:.02em;white-space:nowrap}
+.top nav{display:flex;align-items:center;gap:1.4rem}
+.top nav a.l{color:#d9d3c8;text-decoration:none;font-weight:500;font-size:.95rem}
+.top nav a.l:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.8rem 1.6rem;border-radius:var(--r-s);font-weight:800;font-size:1rem;text-decoration:none;letter-spacing:.01em;transition:transform var(--t),box-shadow var(--t),background var(--t)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--cedar);color:#fff;box-shadow:var(--sh-2),inset 0 0 0 2px rgba(255,255,255,.18)}
+.btn-call:hover{background:var(--cedar-d);transform:translateY(-1px);box-shadow:var(--sh-3)}
+.btn-ghost{color:var(--ink);border:2px solid var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--card)}
+.top .btn{min-height:42px;padding:.5rem 1rem;font-size:.95rem}
+@media (max-width:760px){.top nav a.l{display:none}.mark span{font-size:1.15rem}}
+@media (max-width:400px){.top .btn .t{display:none}.top .btn{padding:.5rem .75rem}}
+
+/* hero */
+.hero{padding:var(--hero-y) 0 var(--s6)}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:var(--s5);align-items:center}
+@media (min-width:960px){.hero .wrap{grid-template-columns:5fr 6fr}}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-d);margin-bottom:var(--s3)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--brand)}
+.hero h1{font-family:var(--sans);font-weight:800;font-size:var(--h1);letter-spacing:-.02em;color:var(--ink)}
+.hero h1 em{font-style:normal;font-family:var(--display);font-weight:400;color:var(--brand);letter-spacing:.01em;display:block;font-size:1.08em;margin-bottom:.25rem}
+.lede{font-size:1.15rem;color:var(--ink-2);margin-top:var(--s3)}
+.today{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;margin:var(--s3) 0;padding:.85rem 1rem;background:var(--card);border-left:5px solid var(--brand);border-radius:0 var(--r-m) var(--r-m) 0;box-shadow:var(--sh-1);max-width:30rem}
+.today b{font-size:1.15rem}
+.today .st{font-weight:700;font-size:.85rem;padding:.2rem .6rem;border-radius:var(--r-pill);background:var(--paper-2);color:var(--ink-2)}
+.today .st.open{background:#dfeadf;color:#25542f}
+.ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:var(--s3)}
+.proof{margin-top:var(--s3);font-size:.95rem;color:var(--ink-2)}
+.proof strong{color:var(--ink)}
+.frame{position:relative;background:var(--card);padding:12px;border-radius:var(--r-s);box-shadow:var(--sh-3);outline:3px solid var(--brand);outline-offset:-8px}
+.frame img{border-radius:2px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.frame figcaption{font-size:.8rem;color:var(--ink-3);padding:.6rem .3rem 0}
+
+/* open-7-days strip */
+.strip{background:var(--brand-d);color:#eef2f6}
+.strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);padding-top:var(--s4);padding-bottom:var(--s4)}
+.badge{flex:none;width:120px;height:120px}
+.strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 2rem}
+.strip li{display:flex;align-items:center;gap:.5rem;font-weight:600}
+.strip li svg{width:20px;height:20px;color:var(--gold)}
+.strip p{margin:0;color:#c9d3de;font-size:.95rem}
+
+/* sections */
+section.sec{padding:var(--section-y) 0}
+.sec-head{display:grid;gap:var(--s2);margin-bottom:var(--s5)}
+.sec-head h2{font-family:var(--display);font-weight:400;font-size:var(--h2);color:var(--ink);letter-spacing:.01em}
+.rule{height:7px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);width:min(220px,40%)}
+.note{font-size:.95rem;color:var(--ink-2)}
+
+/* menu boards */
+#menu{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-grid{display:grid;grid-template-columns:1fr;gap:var(--s5)}
+@media (min-width:980px){.menu-grid{grid-template-columns:1fr 1fr 17rem}}
+.board{border:2px solid var(--ink);padding:var(--s4) var(--s4) var(--s3);position:relative;background:var(--card)}
+.board::before{content:"";position:absolute;inset:5px;border:1px solid var(--ink);pointer-events:none}
+.board h3{font-family:var(--display);font-weight:400;font-size:1.9rem;color:var(--brand);margin-bottom:var(--s3)}
+.cat{margin:0 0 var(--s4)}
+.cat h4{margin:0 0 .5rem;font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--cedar-d);display:flex;align-items:center;gap:.6rem}
+.cat h4::after{content:"";flex:1;border-bottom:1px dashed var(--line)}
+.cat ul{list-style:none;margin:0;padding:0}
+.cat li{padding:.35rem 0}
+.cat li b{font-weight:700}
+.cat li span{display:block;font-size:.92rem;color:var(--ink-2)}
+.cat .lead-in{font-size:.9rem;color:var(--ink-2);margin:0 0 .4rem;font-style:italic}
+.side{display:grid;gap:var(--s3);align-content:start}
+.side figure{background:var(--paper);padding:8px;border:1px solid var(--line);border-radius:var(--r-s)}
+.side img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.side figcaption{font-size:.8rem;color:var(--ink-3);padding-top:.4rem}
+.side a{display:block}
+.scratch{margin-top:var(--s4);padding:var(--s3) var(--s4);background:var(--paper);border-left:5px solid var(--cedar);border-radius:0 var(--r-m) var(--r-m) 0;max-width:46rem}
+.scratch blockquote{margin:0;font-size:1.2rem;font-weight:700}
+.scratch p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.menu-call{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:var(--s4)}
+
+/* sign + reviews */
+.signrow{display:grid;grid-template-columns:1fr;gap:var(--s5);align-items:center}
+@media (min-width:900px){.signrow{grid-template-columns:7fr 5fr}}
+.signrow figure img{border-radius:var(--r-l);box-shadow:var(--sh-3);width:100%;aspect-ratio:960/585;object-fit:cover}
+.signrow figcaption{font-size:.8rem;color:var(--ink-3);padding-top:.5rem}
+.score{display:flex;align-items:baseline;gap:.6rem;margin-bottom:var(--s3)}
+.score .n{font-family:var(--display);font-size:3.6rem;line-height:1;color:var(--brand)}
+.score .c{font-weight:700}
+.stars{display:flex;gap:2px;color:var(--cedar);margin-bottom:var(--s3)}
+.stars svg{width:22px;height:22px}
+.quote{background:var(--card);border-radius:var(--r-m);padding:var(--s3) var(--s4);box-shadow:var(--sh-2);margin:0 0 var(--s3)}
+.quote q{font-size:1.25rem;font-weight:700;quotes:"\201C" "\201D"}
+.quote cite{display:block;font-style:normal;font-size:.85rem;color:var(--ink-3);margin-top:.5rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;font-weight:600}
+
+/* visit */
+#visit{background:var(--ink);color:#e9e5de}
+#visit .sec-head h2{color:#fff}
+#visit .rule{border-color:#e9e5de}
+.visit-grid{display:grid;grid-template-columns:1fr;gap:var(--s5)}
+@media (min-width:900px){.visit-grid{grid-template-columns:5fr 7fr}}
+.hours{width:100%;border-collapse:collapse;margin-bottom:var(--s4)}
+.hours th,.hours td{text-align:left;padding:.55rem 0;border-bottom:1px solid #41474e;font-size:1rem}
+.hours th{font-weight:500;color:#c4c0b8}
+.hours td{font-weight:700;text-align:right}
+.hours tr.is-today th,.hours tr.is-today td{color:var(--gold)}
+.addr{font-style:normal;font-size:1.1rem;line-height:1.6;margin-bottom:var(--s3)}
+.addr a{color:#fff}
+#visit .btn-ghost{color:#fff;border-color:#e9e5de}
+#visit .btn-ghost:hover{background:#e9e5de;color:var(--ink)}
+.map{border-radius:var(--r-l);overflow:hidden;border:3px solid var(--brand);background:#33383e}
+.map iframe{display:block;width:100%;height:100%;min-height:360px;border:0}
+.small{font-size:.9rem;color:#b9b5ad}
+
+/* closing */
+.closing{padding:var(--section-y) 0;text-align:left}
+.closing .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s4)}
+.closing h2{font-family:var(--display);font-weight:400;font-size:var(--h2);color:var(--brand-d)}
+footer{background:#1d2125;color:#b9b5ad;padding:var(--s5) 0 var(--s4);font-size:.92rem}
+footer .wrap{display:grid;gap:var(--s3);grid-template-columns:1fr}
+@media (min-width:760px){footer .wrap{grid-template-columns:2fr 1fr 1fr}}
+footer a{color:#e9e5de}
+footer .fm{font-family:var(--display);color:var(--gold);font-size:1.4rem;text-shadow:2px 2px 0 #0f1114}
+footer .fine{grid-column:1/-1;border-top:1px solid #353a40;padding-top:var(--s3);font-size:.8rem;color:#8d8a84}
+
+/* mobile action bar */
+.bar{display:none}
+@media (max-width:760px){
+  .bar{display:grid;grid-template-columns:1.4fr 1fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.55rem .75rem calc(.55rem + env(safe-area-inset-bottom));background:var(--ink);border-top:3px solid var(--brand)}
+  .bar .btn{min-height:48px;padding:.6rem .5rem;font-size:.95rem}
+  .bar .btn-ghost{color:#fff;border-color:#e9e5de}
+  body{padding-bottom:76px}
+}
+:focus-visible{outline:3px solid var(--cedar);outline-offset:2px}
+
+/* round 2 */
+section,[id]{scroll-margin-top:84px}
+.mnav{display:none;position:relative}
+.mnav summary{list-style:none;display:flex;align-items:center;gap:.4rem;min-height:44px;padding:.4rem .8rem;border:2px solid #e9e5de;border-radius:var(--r-s);cursor:pointer;font-weight:700;color:#f3efe8}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary svg{width:20px;height:20px}
+.mnav-panel{position:absolute;right:0;top:calc(100% + 10px);background:var(--card);border:2px solid var(--brand);border-radius:var(--r-m);box-shadow:var(--sh-4,0 8px 16px rgba(20,20,20,.1));padding:.4rem;min-width:13rem;display:grid}
+.mnav-panel a{color:var(--ink);text-decoration:none;font-weight:700;padding:.8rem 1rem;border-radius:var(--r-s)}
+.mnav-panel a:hover{background:var(--paper)}
+@media (max-width:760px){.mnav{display:block}.hcall{display:none!important}}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem)}
+.hero-art{position:relative;max-width:560px;justify-self:end;width:100%;padding-bottom:3.5rem}
+.hero-art .frame img{aspect-ratio:1080/675}
+.signcard{position:absolute;left:-2.5rem;bottom:0;width:52%;background:var(--card);padding:6px;border:3px solid var(--brand);border-radius:var(--r-s);box-shadow:var(--sh-3);transform:rotate(-2.5deg)}
+.signcard img{width:100%;aspect-ratio:960/585;object-fit:cover}
+@media (max-width:959px){.hero-art{justify-self:stretch;max-width:540px;margin:0 auto}.signcard{left:-.25rem;width:48%}}
+.gchip{display:inline-flex;align-items:center;gap:.6rem;padding:.35rem .9rem .35rem .4rem;min-height:48px;border-radius:var(--r-s);background:var(--card);box-shadow:var(--sh-1);color:var(--ink);text-decoration:none;font-size:1rem;line-height:1.15}
+.gchip .gs{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--r-pill);background:var(--cedar);color:#fff}
+.gchip .gs svg{width:20px;height:20px}
+.gchip b{font-size:1.05rem}
+details.board summary{list-style:none;display:flex;align-items:baseline;justify-content:space-between;gap:1rem;cursor:pointer;margin-bottom:var(--s3)}
+details.board summary::-webkit-details-marker{display:none}
+details.board summary h3{margin:0}
+details.board summary .hint{font-size:.85rem;color:var(--ink-3);font-weight:600}
+details.board summary::after{content:"+";font-weight:800;font-size:1.6rem;line-height:1;color:var(--brand)}
+details.board[open] summary::after{content:"–"}
+@media (min-width:980px){details.board summary{pointer-events:none}details.board summary::after{display:none}}
+@media (min-width:600px) and (max-width:979px){.board-body{columns:2;column-gap:2rem}.board-body .cat{break-inside:avoid}}
+@media (max-width:599px){.board{padding:var(--s3)}.cat{margin-bottom:var(--s3)}.cat li{padding:.2rem 0}.cat li span{font-size:.88rem}details.board summary{margin-bottom:0}details.board[open] summary{margin-bottom:var(--s3)}.side{grid-template-columns:1fr 1fr}}
+.revgrid{display:grid;grid-template-columns:1fr;gap:var(--s4)}
+@media (min-width:820px){.revgrid{grid-template-columns:1fr 1.3fr}}
+.revcard{background:var(--card);border-radius:var(--r-l);padding:var(--s4);box-shadow:var(--sh-2);border-top:6px solid var(--brand)}
+.revcard + .revcard{border-top-color:var(--cedar)}
+.revlabel{font-family:var(--sans);font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin-bottom:var(--s3);padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.revcard .quote{box-shadow:none;padding:0;background:none}
+.revcard a{font-weight:700}
+.hsign{--n:18px;background:var(--brand);padding:5px;margin-bottom:var(--s4);max-width:30rem;
+ -webkit-mask:radial-gradient(circle var(--n) at top left,transparent 98%,#fff) top left/51% 51% no-repeat,radial-gradient(circle var(--n) at top right,transparent 98%,#fff) top right/51% 51% no-repeat,radial-gradient(circle var(--n) at bottom left,transparent 98%,#fff) bottom left/51% 51% no-repeat,radial-gradient(circle var(--n) at bottom right,transparent 98%,#fff) bottom right/51% 51% no-repeat;
+ mask:radial-gradient(circle var(--n) at top left,transparent 98%,#fff) top left/51% 51% no-repeat,radial-gradient(circle var(--n) at top right,transparent 98%,#fff) top right/51% 51% no-repeat,radial-gradient(circle var(--n) at bottom left,transparent 98%,#fff) bottom left/51% 51% no-repeat,radial-gradient(circle var(--n) at bottom right,transparent 98%,#fff) bottom right/51% 51% no-repeat}
+.hsign-in{--n:14px;background:var(--card);color:var(--ink);padding:var(--s3) var(--s4) var(--s2);-webkit-mask:inherit;mask:inherit}
+.hsign-t{font-family:var(--display);font-size:2rem;color:var(--gold);text-shadow:2px 2px 0 var(--ink),3px 3px 0 var(--ink);margin:0 0 .5rem;text-align:center;max-width:none}
+.hsign .hours{margin-bottom:0}
+.hsign .hours th,.hsign .hours td{border-bottom:1px dashed var(--line)}
+.hsign .hours tr:last-child th,.hsign .hours tr:last-child td{border-bottom:0}
+.hsign .hours th{color:var(--ink-2)}
+.hsign .hours tr.is-today th,.hsign .hours tr.is-today td{color:var(--cedar-d)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Cheyenne Cafe home">
+      <svg width="46" height="30" viewBox="0 0 46 30" aria-hidden="true"><path d="M6 1h34a5 5 0 0 0 5 5v18a5 5 0 0 0-5 5H6a5 5 0 0 0-5-5V6a5 5 0 0 0 5-5z" fill="#fbf9f5" stroke="#3e6c9b" stroke-width="2"/><path d="M6.5 22.5 11 8" stroke="#24282d" stroke-width="3" stroke-linecap="round"/><path d="M39.5 22.5 35 8" stroke="#6b4a2e" stroke-width="3" stroke-linecap="round"/><rect x="15" y="9" width="16" height="4" rx="1" fill="#ecc25c" stroke="#24282d" stroke-width="1"/><rect x="13.5" y="15.5" width="19" height="6" rx="1" fill="#ecc25c" stroke="#24282d" stroke-width="1"/></svg>
+      <span>Cheyenne Cafe</span>
+    </a>
+    <nav aria-label="Main">
+      <a class="l" href="#menu">Menu</a>
+      <a class="l" href="#visit">Hours &amp; map</a>
+      <a class="l" href="#reviews">Reviews</a>
+      <details class="mnav">
+        <summary aria-label="Open page menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></summary>
+        <div class="mnav-panel">
+          <a href="#menu">Food menu</a>
+          <a href="#visit">Hours &amp; map</a>
+          <a href="#reviews">Reviews</a>
+        </div>
+      </details>
+      <a class="btn btn-call hcall" href="tel:+15414326300"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="t">(541) 432-6300</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero boards" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Breakfast &amp; lunch cafe · Joseph, Oregon</div>
+      <h1 id="h1">Good home cookin', breakfast and lunch on Main Street in Joseph</h1>
+      <p class="lede">Pancakes, biscuits and gravy, three-egg omelettes, burgers on a homemade bun and soup of the day. Come sit down, or call ahead and we'll have it ready.</p>
+      <div class="today" aria-live="polite">
+        <span>Today</span><b>6:00 AM – 2:00 PM</b><span class="st" id="openState">Open every day</span>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-call" href="tel:+15414326300"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (541) 432-6300</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cheyenne+Cafe%2C+209+Main+St%2C+Joseph%2C+OR+97846&amp;destination_place_id=ChIJAUbC2-8HpFQRc_Mzh--3QNQ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</a>
+        <a class="gchip" href="#reviews"><span class="gs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span><span><b>4.6 on Google</b><br>559 reviews</span></a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <figure class="frame">
+        <img src="assets/cheyenne-cafe-storefront-main-st-joseph.jpg" width="1080" height="675" fetchpriority="high" loading="eager" sizes="(min-width:960px) 540px, 92vw" alt="Cheyenne Cafe storefront on Main Street in Joseph, Oregon, with the Cheyenne Cafe sign and Good Home Cookin' painted on the window">
+        <figcaption>209 Main St, Joseph</figcaption>
+      </figure>
+      <figure class="signcard">
+        <img src="assets/cheyenne-cafe-hand-painted-sign.jpg" width="960" height="585" loading="eager" alt="Close-up of the Cheyenne Cafe sign with feathers and gold lettering on the board siding">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <svg class="badge" viewBox="0 0 120 120" role="img" aria-label="Open 7 days a week, 6 AM to 2 PM">
+      <circle cx="60" cy="60" r="57" fill="#a8542a"/>
+      <circle cx="60" cy="60" r="50" fill="none" stroke="#fbf9f5" stroke-width="1.5" stroke-dasharray="3 4"/>
+      <text x="60" y="44" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="800" font-size="12" letter-spacing="2" fill="#fbf9f5">OPEN</text>
+      <text x="60" y="68" text-anchor="middle" font-family="Sancreek, Georgia, serif" font-size="21" fill="#ecc25c">7 Days</text>
+      <text x="60" y="88" text-anchor="middle" font-family="Libre Franklin, sans-serif" font-weight="700" font-size="11.5" fill="#fbf9f5">6 AM – 2 PM</text>
+    </svg>
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>Dine in</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>Outdoor seating</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M5 12h14"/></svg>Curbside pickup</li>
+    </ul>
+    <p>Call ahead on (541) 432-6300 and tell us when you'll pull up.</p>
+  </div>
+</div>
+
+<section class="sec" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="menu-h">What's on the board</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="note">Written out from our printed menu as we posted it on Facebook (March 17, 2020). Dishes and prices change, so prices are left off here. Call (541) 432-6300 for today's menu and the soup of the day.</p>
+    </div>
+    <div class="menu-grid">
+      <details class="board" open>
+        <summary><h3>Breakfast</h3><span class="hint">6 AM on</span></summary>
+        <div class="board-body">
+        <div class="cat"><h4>Pancakes</h4><ul>
+          <li><b>Large Buttermilk Pancakes</b><span>Stack of three, short stack of two, or one pancake</span></li>
+          <li><b>Pancake Sandwich</b><span>Topped with two slices of bacon and two eggs</span></li>
+        </ul></div>
+        <div class="cat"><h4>French toast</h4><ul>
+          <li><b>Cowboy Joe</b><span>Two slices of French toast with two eggs and three slices of bacon</span></li>
+          <li><b>Our Ol' Fashioned Thick Sliced French Toast</b><span>Three slices or five slices</span></li>
+        </ul></div>
+        <div class="cat"><h4>Good Ol' Traditional Breakfasts</h4>
+          <p class="lead-in">Eggs with three pancakes, hashbrowns and toast or biscuit, or biscuit &amp; gravy</p><ul>
+          <li><b>Choose one</b><span>Ham, links, bacon, smoked German sausage or sausage patty</span></li>
+        </ul></div>
+        <div class="cat"><h4>Homemade biscuits &amp; gravy</h4><ul>
+          <li><b>One or Two Biscuits &amp; Gravy</b></li>
+          <li><b>One Biscuit &amp; Hashbrowns</b><span>Covered with gravy</span></li>
+          <li><b>Large or Half Order of Hashbrowns</b><span>Covered with gravy</span></li>
+        </ul></div>
+        <div class="cat"><h4>Fluffy pan made omelettes</h4>
+          <p class="lead-in">Three eggs, with pancakes, hashbrowns and toast or biscuit, or biscuit &amp; gravy</p><ul>
+          <li><b>Western</b><span>Ham, onions, peppers and cheddar cheese</span></li>
+          <li><b>Veggie</b><span>Onions, peppers, mushrooms, tomatoes, cheddar cheese</span></li>
+          <li><b>Ham, Bacon or Sausage</b><span>With cheddar cheese</span></li>
+          <li><b>Good Ol' Cheddar Cheese</b><span>Nothing but cheddar in this one</span></li>
+        </ul></div>
+        <div class="cat"><h4>Hey Pard, I mean "Big Uns"</h4><ul>
+          <li><b>Giant Ham Steak</b><span>One pound plus ham steak, with three eggs, hashbrowns, and toast or homemade biscuit</span></li>
+        </ul></div>
+        <div class="cat"><h4>Specialty breakfast</h4><ul>
+          <li><b>Meadow Muffin</b><span>Grilled English muffin topped with ham, scrambled eggs and cheddar, with hashbrowns</span></li>
+          <li><b>Chicken Fried Steak</b><span>With two eggs, hashbrowns, and toast or biscuit</span></li>
+        </ul></div>
+        <div class="cat"><h4>Muffins &amp; pastries</h4><ul>
+          <li><b>Giant Cinnamon Roll</b><span>Topped with dripping butter</span></li>
+          <li><b>Homemade Buttermilk Biscuit</b></li>
+          <li><b>English Muffin</b></li>
+        </ul></div>
+      </div>
+
+      </details>
+
+      <details class="board" open>
+        <summary><h3>Lunch</h3><span class="hint">burgers, soup, sandwiches</span></summary>
+        <div class="board-body">
+        <div class="cat"><h4>Hamburgers</h4>
+          <p class="lead-in">A 1/3 lb. patty on our homemade bun, with fries, cottage cheese or green salad</p><ul>
+          <li><b>Hamburger · Cheeseburger</b></li>
+          <li><b>Bacon Cheeseburger · Double Cheeseburger</b></li>
+          <li><b>Double Bacon Cheeseburger</b></li>
+          <li><b>Mushroom Cheeseburger</b></li>
+          <li><b>Chili Burger</b><span>With cheese and onions</span></li>
+          <li><b>Patty Melt</b><span>On thick sourdough</span></li>
+          <li><b>Fish Burger</b><span>With tartar sauce</span></li>
+        </ul></div>
+        <div class="cat"><h4>Soup &amp; crackers</h4><ul>
+          <li><b>Soup of the day</b><span>Small, medium or large bowl. Ask your server what's on today.</span></li>
+        </ul></div>
+        <div class="cat"><h4>Sandwiches, hot &amp; cold</h4>
+          <p class="lead-in">On 8 grain, sourdough, rye or white</p><ul>
+          <li><b>Whole or Half Ham or Turkey Sandwich</b><span>Along with a bowl of soup</span></li>
+          <li><b>Ham Sandwich · Turkey Sandwich</b><span>With fries or chips</span></li>
+          <li><b>BLT</b></li>
+          <li><b>Grilled Cheese</b></li>
+        </ul></div>
+        <div class="cat"><h4>Baskets</h4>
+          <p class="lead-in">With garlic toast and fries</p><ul>
+          <li><b>Chicken Strip Basket</b><span>With ranch</span></li>
+          <li><b>Corona Battered Cod Fish Fillets</b></li>
+          <li><b>Shrimp</b></li>
+        </ul></div>
+        <div class="cat"><h4>Old fashioned doggies</h4><ul>
+          <li><b>Classic Hot Dog · Corn Dog</b><span>With fries</span></li>
+        </ul></div>
+        <div class="cat"><h4>Salad</h4><ul>
+          <li><b>Garden Salad</b><span>Your choice of dressing</span></li>
+        </ul></div>
+        <div class="scratch">
+          <blockquote>"Everything is made from scratch, please be patient."</blockquote>
+          <p>Printed along the bottom of our menu.</p>
+        </div>
+        </div>
+      </details>
+
+      <div class="side">
+        <figure><a href="assets/cheyenne-cafe-breakfast-menu-2020.jpg"><img src="assets/cheyenne-cafe-breakfast-menu-2020.jpg" width="720" height="960" loading="lazy" alt="Cheyenne Cafe printed breakfast menu, photographed March 2020"></a><figcaption>March 2020 breakfast menu. Prices have changed, call for current.</figcaption></figure>
+        <figure><a href="assets/cheyenne-cafe-lunch-menu-2020.jpg"><img src="assets/cheyenne-cafe-lunch-menu-2020.jpg" width="720" height="960" loading="lazy" alt="Cheyenne Cafe printed lunch menu with hamburgers, soup, sandwiches and baskets, photographed March 2020"></a><figcaption>March 2020 lunch menu. Prices have changed, call for current.</figcaption></figure>
+      </div>
+    </div>
+    <div class="menu-call">
+      <a class="btn btn-call" href="tel:+15414326300"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call to order ahead</a>
+      <span class="note">Kitchen open 6 AM – 2 PM, every day.</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec boards" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="rev-h">What guests say</h2>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+    <div class="revgrid">
+      <div class="revcard">
+        <h3 class="revlabel">Google rating</h3>
+        <div class="score"><span class="n">4.6</span><span class="c">out of 5 · 559 reviews</span></div>
+        <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" opacity=".45"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <a href="https://search.google.com/local/writereview?placeid=ChIJAUbC2-8HpFQRc_Mzh--3QNQ" target="_blank" rel="noopener">Leave us a Google review</a>
+      </div>
+      <div class="revcard">
+        <h3 class="revlabel">On Facebook</h3>
+        <figure class="quote">
+          <q>Great food nice people great service</q>
+          <cite>Todd Eoff, Facebook recommendation, 2023</cite>
+        </figure>
+        <a href="https://www.facebook.com/p/Cheyenne-Cafe-100063782553523/" target="_blank" rel="noopener">Follow us on Facebook</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="visit-h">Find us on Main Street</h2>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+    <div class="visit-grid">
+      <div>
+        <div class="hsign"><div class="hsign-in">
+        <p class="hsign-t">Open 7 Days</p>
+        <table class="hours" aria-label="Opening hours">
+          <tbody>
+            <tr data-d="1"><th scope="row">Monday</th><td>6:00 AM – 2:00 PM</td></tr>
+            <tr data-d="2"><th scope="row">Tuesday</th><td>6:00 AM – 2:00 PM</td></tr>
+            <tr data-d="3"><th scope="row">Wednesday</th><td>6:00 AM – 2:00 PM</td></tr>
+            <tr data-d="4"><th scope="row">Thursday</th><td>6:00 AM – 2:00 PM</td></tr>
+            <tr data-d="5"><th scope="row">Friday</th><td>6:00 AM – 2:00 PM</td></tr>
+            <tr data-d="6"><th scope="row">Saturday</th><td>6:00 AM – 2:00 PM</td></tr>
+            <tr data-d="0"><th scope="row">Sunday</th><td>6:00 AM – 2:00 PM</td></tr>
+          </tbody>
+        </table>
+        </div></div>
+        <address class="addr">Cheyenne Cafe<br>209 Main St<br>Joseph, OR 97846<br><a href="tel:+15414326300">(541) 432-6300</a></address>
+        <div class="ctas">
+          <a class="btn btn-call" href="tel:+15414326300">Call (541) 432-6300</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cheyenne+Cafe%2C+209+Main+St%2C+Joseph%2C+OR+97846&amp;destination_place_id=ChIJAUbC2-8HpFQRc_Mzh--3QNQ" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <p class="small" style="margin-top:var(--s3)">Hours shown in Pacific time.</p>
+      </div>
+      <div class="map">
+        <iframe title="Map of Cheyenne Cafe, 209 Main St, Joseph, Oregon" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-117.2361%2C45.3511%2C-117.2241%2C45.3571&amp;layer=mapnik&amp;marker=45.3541437%2C-117.2301326"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing boards" aria-label="Call the cafe">
+  <div class="wrap">
+    <h2>Hungry? We're on till 2.</h2>
+    <a class="btn btn-call" href="tel:+15414326300"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (541) 432-6300</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fm">Cheyenne Cafe</div>
+      <p style="margin-top:.5rem">Breakfast and lunch in Joseph, Oregon.</p>
+    </div>
+    <div>
+      <strong style="color:#e9e5de">Visit</strong><br>209 Main St<br>Joseph, OR 97846<br><a href="tel:+15414326300">(541) 432-6300</a>
+    </div>
+    <div>
+      <strong style="color:#e9e5de">Hours</strong><br>Every day<br>6:00 AM – 2:00 PM<br><a href="https://www.facebook.com/p/Cheyenne-Cafe-100063782553523/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="fine">© Cheyenne Cafe, Joseph, Oregon · Preview site</p>
+  </div>
+</footer>
+
+<div class="bar" role="navigation" aria-label="Quick actions">
+  <a class="btn btn-call" href="tel:+15414326300">Call the cafe</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cheyenne+Cafe%2C+209+Main+St%2C+Joseph%2C+OR+97846&amp;destination_place_id=ChIJAUbC2-8HpFQRc_Mzh--3QNQ" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+(function(){
+  var m=document.querySelector('.mnav');
+  if(m){m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.open=false})});
+    document.addEventListener('click',function(e){if(m.open&&!m.contains(e.target))m.open=false});}
+  if(window.matchMedia('(max-width:599px)').matches){document.querySelectorAll('details.board').forEach(function(d,i){if(i>0)d.open=false})}
+})();
+(function(){
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){for(var i=0;i<p.length;i++){if(p[i].type===t)return p[i].value}};
+    var days={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    var d=days[g('weekday')],h=parseInt(g('hour'),10)%24,m=parseInt(g('minute'),10),mins=h*60+m;
+    var row=document.querySelector('.hours tr[data-d="'+d+'"]');if(row)row.className='is-today';
+    var st=document.getElementById('openState');
+    if(mins>=360&&mins<840){st.textContent='Open now';st.className='st open'}
+    else if(mins<360){st.textContent='Opens at 6 AM'}
+    else{st.textContent='Closed now · opens 6 AM tomorrow'}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
