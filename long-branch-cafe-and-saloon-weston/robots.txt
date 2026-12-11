@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/long-branch-cafe-and-saloon-weston/sitemap.xml
