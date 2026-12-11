@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/thunderegg-coffee-co-nyssa/sitemap.xml
