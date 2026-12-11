@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://falconwebstudio.com/websites/the-get-a-way-mill-city/sitemap.xml
