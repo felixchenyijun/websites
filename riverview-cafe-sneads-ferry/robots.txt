@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/riverview-cafe-sneads-ferry/sitemap.xml
