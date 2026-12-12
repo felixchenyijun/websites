@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/charlies-bakery-cafe-las-vegas-nm/sitemap.xml
