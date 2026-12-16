@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/burritos-tacos-y-mas-morgan-hill/sitemap.xml
