@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/blue-ridge-pizza-company-etowah/sitemap.xml
