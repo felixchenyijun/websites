@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/taylor-bros-hot-dogs-visalia/sitemap.xml
