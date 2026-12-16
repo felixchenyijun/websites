@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/blue-42s-burger-bar-morganton/sitemap.xml
