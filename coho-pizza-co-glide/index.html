@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coho Pizza Co. | Tavern-Style Pizza in Glide, OR</title>
+<meta name="description" content="Coho Pizza Co. in Old Town Glide on the North Umpqua Highway: tavern-style thin-crust pizza, shareable dips, wings, salads and a daily homemade soup. Dine in, take out, porch seating. Call (541) 872-1743.">
+<link rel="canonical" href="https://falconwebstudio.com/websites/coho-pizza-co-glide/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coho Pizza Co. | Thin-crust pizza in Old Town Glide, Oregon">
+<meta property="og:description" content="Tavern-style thin-crust pizza on the North Umpqua Highway. Dine in or take out: (541) 872-1743.">
+<meta property="og:url" content="https://falconwebstudio.com/websites/coho-pizza-co-glide/">
+<meta property="og:image" content="https://falconwebstudio.com/websites/coho-pizza-co-glide/assets/coho-pepperoni-tavern-pizza-glide.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16293b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Red+Hat+Text:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/coho-pepperoni-tavern-pizza-glide.jpg" fetchpriority="high">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "COHO PIZZA CO.",
+  "url": "https://falconwebstudio.com/websites/coho-pizza-co-glide/",
+  "image": "https://falconwebstudio.com/websites/coho-pizza-co-glide/assets/coho-pepperoni-tavern-pizza-glide.jpg",
+  "telephone": "+1-541-872-1743",
+  "servesCuisine": "Pizza",
+  "hasMenu": "https://falconwebstudio.com/websites/coho-pizza-co-glide/#menu",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "20194 N Umpqua Hwy",
+    "addressLocality": "Glide",
+    "addressRegion": "OR",
+    "postalCode": "97443",
+    "addressCountry": "US"
+  },
+  "geo": {"@type": "GeoCoordinates", "latitude": 43.307988, "longitude": -123.0773189},
+  "areaServed": {"@type": "City", "name": "Glide, Oregon"},
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "16:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "11:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "19:00"}
+  ],
+  "sameAs": ["https://www.facebook.com/profile.php?id=100093304690104", "https://www.instagram.com/cohopizzaco/"]
+}
+</script>
+<style>
+:root{
+  --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--s6:4rem;--s7:6rem;--s8:8rem;
+  --section-y:clamp(3.5rem,8vw,7.5rem);
+  --hero-y:clamp(3rem,7vw,6.5rem);
+  --container:75rem;
+  --measure:62ch;
+  --h1:clamp(2.9rem,7.2vw,5.6rem);
+  --h2:clamp(2.2rem,4.6vw,3.4rem);
+  --h3:1.45rem;
+  --body:1.0625rem;
+  --small:.875rem;
+  --lh-body:1.55;
+  --lh-head:.98;
+  /* Coho brand: charcoal logo badge, steel blue, menu-paper grey, tomato CTA */
+  --ink:#1d2024;
+  --ink-2:#4f565e;
+  --ink-3:#7a828b;
+  --line:#d5d8d6;
+  --bg:#f3f3ef;      /* menu paper */
+  --bg-2:#e6e8e3;
+  --paper:#fbfbf8;
+  --brand:#2b5d86;
+  --brand-d:#16293b; /* night river */
+  --accent:#c63f24;  /* tomato, CTAs only */
+  --accent-d:#a8331b;
+  --r-s:4px;--r-m:10px;--r-l:22px;--r-pill:999px;
+  --sh-1:0 1px 2px rgba(18,24,30,.07);
+  --sh-2:0 2px 4px rgba(18,24,30,.06),0 6px 12px rgba(18,24,30,.06);
+  --sh-3:0 6px 12px rgba(18,24,30,.08),0 18px 36px rgba(18,24,30,.10);
+  --sh-4:0 10px 20px rgba(18,24,30,.10),0 30px 60px rgba(18,24,30,.16);
+  --t:180ms cubic-bezier(.2,.6,.2,1);
+  --display:"League Gothic","Arial Narrow",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;font-family:"Red Hat Text",system-ui,sans-serif;font-size:var(--body);line-height:var(--lh-body);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+p{max-width:var(--measure);margin:0 0 var(--s2)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:var(--lh-head);letter-spacing:.01em;margin:0;text-transform:uppercase}
+h2{font-size:var(--h2)}
+h3{font-size:var(--h3)}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
+.eyebrow{font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin:0 0 var(--s2)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--paper);padding:.5rem 1rem}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:.85rem 1.6rem;border-radius:var(--r-m);font-weight:700;font-size:1.02rem;text-decoration:none;transition:transform var(--t),box-shadow var(--t),background var(--t);white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--accent);color:#fff;box-shadow:var(--sh-2)}
+.btn-call:hover{background:var(--accent-d);transform:translateY(-1px);box-shadow:var(--sh-3)}
+.btn-ghost{border:2px solid currentColor;color:inherit}
+.btn-ghost:hover{transform:translateY(-1px)}
+
+/* header */
+.top{background:var(--brand-d);color:#e9eef2;position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(255,255,255,.08)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);min-height:64px}
+.brandmark{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brandmark img{width:46px;height:auto;border-radius:var(--r-s)}
+.brandmark span{font-family:var(--display);font-size:1.6rem;letter-spacing:.04em;line-height:1}
+.nav{display:flex;gap:clamp(1rem,2.2vw,2rem);align-items:center}
+.nav a{text-decoration:none;font-weight:500;font-size:.97rem;opacity:.86}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.top-call{font-family:var(--mono);font-weight:600;text-decoration:none;background:var(--accent);color:#fff;padding:.55rem 1rem;border-radius:var(--r-pill);font-size:.92rem;white-space:nowrap}
+.chips{display:none}
+
+/* hero */
+.hero{background-color:var(--brand-d);color:#eef2f5;position:relative;overflow:hidden;
+  background-image:
+   linear-gradient(135deg,rgba(255,255,255,.035) 25%,transparent 25%),
+   linear-gradient(225deg,rgba(255,255,255,.035) 25%,transparent 25%),
+   linear-gradient(45deg,rgba(255,255,255,.035) 25%,transparent 25%),
+   linear-gradient(315deg,rgba(255,255,255,.035) 25%,transparent 25%);
+  background-size:22px 22px;background-position:11px 0,11px 0,0 0,0 0}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:var(--s5);padding-top:var(--hero-y);padding-bottom:var(--hero-y);align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:var(--s6)}}
+.hero-tag{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--mono);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:#bcd0e0;margin-bottom:var(--s3)}
+.hero-tag svg{width:18px;height:18px}
+.hero h1{font-size:var(--h1);color:#fff;max-width:13ch}
+.hero h1 em{font-style:normal;color:#9cc3e3}
+.hero .lede{font-size:1.14rem;color:#d3dde6;margin:var(--s3) 0 var(--s4);max-width:44ch}
+.today{display:flex;flex-wrap:nowrap;align-items:center;gap:.5rem .9rem;font-family:var(--mono);font-size:.95rem;margin-bottom:var(--s4);padding:.7rem 1rem;border:1px solid rgba(255,255,255,.18);border-radius:var(--r-m);background:rgba(255,255,255,.04);width:fit-content;max-width:100%}
+.dot{width:10px;height:10px;border-radius:50%;background:#8a96a2;flex:none}
+.dot.open{background:#5fd08a;box-shadow:0 0 0 4px rgba(95,208,138,.18)}
+.cta-row{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.hero-phone{font-family:var(--mono);font-size:.95rem;color:#c7d3dd;margin:var(--s3) 0 0}
+.hero-phone a{color:#fff;font-weight:600}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r-l);box-shadow:var(--sh-4)}
+.hero-photo figcaption{position:absolute;left:var(--s2);bottom:var(--s2);background:rgba(22,41,59,.86);color:#e8eef3;font-family:var(--mono);font-size:.78rem;padding:.4rem .7rem;border-radius:var(--r-s)}
+.hero-photo .badge-float{position:absolute;right:-12px;top:-18px;width:118px;aspect-ratio:auto;transform:rotate(6deg);border-radius:var(--r-m);box-shadow:var(--sh-3);border:4px solid #fff}
+@media(max-width:899px){.hero-photo .badge-float{width:88px;right:6px;top:-26px}}
+
+/* roadside strip */
+.strip{background:var(--paper);border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);padding-top:var(--s3);padding-bottom:var(--s3);align-items:center}
+.strip-item{display:flex;align-items:center;gap:.6rem;font-size:.98rem;color:var(--ink-2)}
+.strip-item strong{color:var(--ink)}
+.strip-item svg{width:20px;height:20px;color:var(--brand);flex:none}
+.stars{color:#c9821c;letter-spacing:1px}
+
+/* menu */
+.menu{padding:var(--section-y) 0}
+.menu-head{display:grid;grid-template-columns:1fr;gap:var(--s3);margin-bottom:var(--s5);align-items:end}
+@media(min-width:900px){.menu-head{grid-template-columns:1.1fr .9fr}}
+.menu-head p{color:var(--ink-2)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r-l);box-shadow:var(--sh-2);overflow:hidden}
+.card-bar{background:var(--ink);color:#f3f3ef;font-family:var(--display);font-size:clamp(1.6rem,3.2vw,2.3rem);letter-spacing:.03em;padding:.85rem clamp(1.25rem,3vw,2.5rem);text-transform:uppercase;display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap}
+.card-bar small{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;color:#b9c0c7;text-transform:none}
+.card-body{display:grid;grid-template-columns:1fr;gap:var(--s5);padding:clamp(1.5rem,4vw,3rem) clamp(1.25rem,3vw,2.5rem)}
+@media(min-width:900px){.card-body{grid-template-columns:.92fr 1.08fr;gap:var(--s6)}}
+.col-title{font-family:var(--display);font-size:1.9rem;text-transform:uppercase;letter-spacing:.03em;margin:0 0 .25rem}
+.col-note{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);margin-bottom:var(--s3)}
+.item{padding:.95rem 0;border-top:1px dashed #c4c8c4}
+.item:first-of-type{border-top:0}
+.item-line{display:flex;align-items:baseline;gap:.5rem}
+.item-name{font-family:var(--display);font-size:1.4rem;letter-spacing:.03em;text-transform:uppercase;line-height:1.05}
+.leader{flex:1;border-bottom:2px dotted #9aa1a8;transform:translateY(-5px);min-width:1.5rem}
+.price{font-family:var(--mono);font-weight:600;font-size:1rem;color:var(--ink)}
+.item p{font-family:var(--mono);font-size:.9rem;line-height:1.55;color:var(--ink-2);margin:.3rem 0 0;max-width:none}
+.pizzas{columns:1;column-gap:var(--s5)}
+@media(min-width:620px){.pizzas{columns:2}}
+.pizzas .item{break-inside:avoid}
+.card-foot{border-top:1px solid var(--line);background:var(--bg-2);padding:1.1rem clamp(1.25rem,3vw,2.5rem);display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;justify-content:space-between;font-size:.95rem;color:var(--ink-2)}
+.card-foot a{font-weight:700;color:var(--accent-d);text-decoration:none;white-space:nowrap}
+.tag{display:inline-block;font-family:var(--mono);font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:#dfe9f1;color:var(--brand-d);padding:.2rem .5rem;border-radius:var(--r-s)}
+
+/* soup board */
+.board{display:grid;grid-template-columns:1fr;gap:var(--s4);margin-top:var(--s5);align-items:stretch}
+@media(min-width:900px){.board{grid-template-columns:.8fr 1.2fr}}
+.board figure{margin:0}
+.board img{width:100%;height:100%;object-fit:cover;border-radius:var(--r-l);aspect-ratio:1/1}
+.board-text{background:var(--brand);color:#eef3f7;border-radius:var(--r-l);padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:center}
+.board-text h3{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:var(--s2)}
+.board-text p{color:#dbe6ef}
+.board-list{list-style:none;padding:0;margin:var(--s2) 0 var(--s3);display:grid;gap:.55rem}
+.board-list li{font-family:var(--mono);font-size:.9rem;display:flex;gap:.7rem;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:.55rem}
+.board-list time{color:#a9c6de;flex:none;min-width:5.2rem}
+.board-text a{color:#fff;font-weight:700}
+
+/* gallery */
+.gallery{background:var(--ink);color:#eef0f2;padding:var(--section-y) 0}
+.gallery .eyebrow{color:#9cc3e3}
+.gal-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s3);align-items:end;margin-bottom:var(--s4)}
+.gal-head p{color:#b8bec5;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}}
+.grid figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r-m)}
+.grid img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform 400ms ease}
+.grid figure:hover img{transform:scale(1.03)}
+.grid figcaption{position:absolute;left:.5rem;bottom:.5rem;right:.5rem;font-family:var(--mono);font-size:.74rem;color:#fff;background:rgba(29,32,36,.78);padding:.3rem .5rem;border-radius:var(--r-s);width:fit-content}
+
+/* reviews */
+.reviews{padding:var(--section-y) 0;background:var(--bg-2)}
+.rev-grid{display:grid;grid-template-columns:1fr;gap:var(--s4);align-items:start}
+@media(min-width:900px){.rev-grid{grid-template-columns:.85fr 1.15fr;gap:var(--s6)}}
+.score{font-family:var(--display);font-size:clamp(5rem,12vw,8rem);line-height:.9;color:var(--brand-d)}
+.score-sub{font-family:var(--mono);font-size:.9rem;color:var(--ink-2);margin:.5rem 0 var(--s3)}
+.quotes{display:grid;gap:var(--s3)}
+blockquote{margin:0;background:var(--paper);border-left:5px solid var(--brand);border-radius:0 var(--r-m) var(--r-m) 0;padding:var(--s3) var(--s4);box-shadow:var(--sh-1)}
+blockquote p{font-size:1.12rem;line-height:1.55;margin:0 0 .8rem;max-width:none}
+blockquote cite{font-style:normal;font-family:var(--mono);font-size:.82rem;color:var(--ink-3)}
+.text-link{font-weight:700;color:var(--accent-d);text-decoration:none}
+.text-link:hover{text-decoration:underline}
+
+/* place */
+.place{padding:var(--section-y) 0}
+.place-grid{display:grid;grid-template-columns:1fr;gap:var(--s5);align-items:center}
+@media(min-width:900px){.place-grid{grid-template-columns:1.1fr .9fr;gap:var(--s6)}}
+.place figure{margin:0}
+.place img{border-radius:var(--r-l);box-shadow:var(--sh-3);width:100%;aspect-ratio:4/3;object-fit:cover}
+.place figcaption{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);margin-top:.6rem}
+.facts{list-style:none;padding:0;margin:var(--s3) 0 0;display:grid;gap:.7rem}
+.facts li{display:flex;gap:.7rem;align-items:flex-start}
+.facts svg{width:22px;height:22px;color:var(--brand);flex:none;margin-top:2px}
+.src{font-family:var(--mono);font-size:.78rem;color:var(--ink-3)}
+
+/* visit */
+.visit{background:var(--brand-d);color:#e7edf2;padding:var(--section-y) 0}
+.visit .eyebrow{color:#9cc3e3}
+.visit-grid{display:grid;grid-template-columns:1fr;gap:var(--s5)}
+@media(min-width:900px){.visit-grid{grid-template-columns:.9fr 1.1fr;gap:var(--s6)}}
+.hours{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.98rem;margin:var(--s3) 0}
+.hours td{padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.hours td:last-child{text-align:right}
+.hours tr.is-today td{color:#fff;font-weight:600}
+.hours tr.is-today td:first-child::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:.5rem;transform:translateY(-1px)}
+.addr{font-size:1.15rem;margin:var(--s3) 0}
+.addr a{color:#fff}
+.map{border-radius:var(--r-l);overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:var(--sh-4);background:#22374a}
+.map iframe{display:block;width:100%;height:clamp(280px,42vw,440px);border:0}
+.map-cap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:.8rem 1rem;font-family:var(--mono);font-size:.8rem;color:#b8c7d4}
+.map-cap a{color:#fff}
+
+footer{background:#121a22;color:#aab5bf;padding:var(--s6) 0 calc(var(--s6) + 70px);font-size:.95rem}
+.foot{display:grid;grid-template-columns:1fr;gap:var(--s4)}
+@media(min-width:760px){.foot{grid-template-columns:1.2fr 1fr 1fr}}
+footer h3{font-size:1.4rem;color:#fff;margin-bottom:.6rem}
+footer a{color:#dfe7ee}
+footer p{margin:0 0 .4rem}
+.fine{border-top:1px solid rgba(255,255,255,.1);margin-top:var(--s5);padding-top:var(--s3);font-size:.82rem;color:#7f8b96}
+
+/* sticky mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(22,41,59,.97);border-top:1px solid rgba(255,255,255,.12)}
+.mbar a{flex:1;justify-content:center;min-height:48px}
+.mbar .btn-ghost{color:#fff}
+
+@media(max-width:860px){
+  .nav,.top-call{display:none}
+  .chips{display:flex;gap:.5rem;overflow-x:auto;padding:.55rem clamp(1.25rem,4vw,2.5rem) .7rem;scrollbar-width:none;background:var(--brand-d);border-top:1px solid rgba(255,255,255,.08)}
+  .chips::-webkit-scrollbar{display:none}
+  .chips a{flex:none;text-decoration:none;font-size:.88rem;font-weight:500;color:#e3ebf1;border:1px solid rgba(255,255,255,.22);border-radius:var(--r-pill);padding:.4rem .9rem}
+  .mbar{display:flex}
+  .top .wrap{min-height:56px}
+}
+@media(max-width:420px){.btn{padding:.8rem 1.1rem;font-size:.98rem}.hero .cta-row .btn{flex:1;justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brandmark" href="#top" aria-label="Coho Pizza Co. home">
+      <img src="assets/coho-pizza-co-logo.jpg" alt="Coho Pizza Co. logo, Glide Oregon" width="452" height="382">
+      <span>Coho Pizza Co.</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#menu">Menu</a>
+      <a href="#soup">Soup &amp; features</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; map</a>
+    </nav>
+    <a class="top-call" href="tel:+15418721743">(541) 872-1743</a>
+  </div>
+  <nav class="chips" aria-label="Jump to section">
+    <a href="#menu">Menu</a><a href="#soup">Soup</a><a href="#photos">Photos</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; map</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hero-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>Old Town Glide &middot; N Umpqua Hwy</p>
+      <h1>Tavern-style pizza in <em>Glide, Oregon</em></h1>
+      <p class="lede">Thin, crisp crust pizzas, shareable dips and wings, salads and a homemade soup of the day. Eat in, out on the porch, or call ahead and take it home.</p>
+      <div class="today" id="today" aria-live="polite"><span class="dot" id="todayDot"></span><span id="todayText">Mon 4&ndash;8 PM &middot; Tue&ndash;Fri 11 AM&ndash;8 PM &middot; Sat 12&ndash;8 PM &middot; Sun 12&ndash;7 PM</span></div>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+15418721743"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call to order</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=COHO+PIZZA+CO&amp;destination_place_id=ChIJ179dtRefxlQRvDbGbzfjnAM" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</a>
+      </div>
+      <p class="hero-phone">Dine in or take out &middot; <a href="tel:+15418721743">(541) 872-1743</a></p>
+    </div>
+    <figure class="hero-photo" style="margin:0">
+      <img src="assets/coho-pepperoni-tavern-pizza-glide.jpg" alt="Pepperoni tavern-style thin-crust pizza from Coho Pizza Co. in Glide, Oregon" width="1400" height="1050" fetchpriority="high" decoding="async">
+      <img class="badge-float" src="assets/coho-pizza-co-logo.jpg" alt="" width="452" height="382" aria-hidden="true">
+      <figcaption>Pepperoni, crisp to the edge</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="strip-item"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><strong>4.8</strong> from 157 reviews on Google</span></div>
+    <div class="strip-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18M5 11V7a7 7 0 0 1 14 0v4M4 11l1 9h14l1-9"/></svg><span>Dine in &middot; Take out &middot; Porch &amp; patio seating</span></div>
+    <div class="strip-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>20194 N Umpqua Hwy, Glide</span></div>
+  </div>
+</div>
+
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="menu-head">
+      <div>
+        <p class="eyebrow">The menu</p>
+        <h2 id="menu-h">Start with a dip. Then it's pizza.</h2>
+      </div>
+      <p>Typed up from the printed menu on our tables (photographed October&ndash;November 2026). Pizza sizes and prices: call <a class="text-link" href="tel:+15418721743">(541) 872-1743</a> and we'll walk you through it.</p>
+    </div>
+
+    <article class="card">
+      <div class="card-bar"><span>After this we're getting pizza!</span><small>prices as printed, Oct 2026</small></div>
+      <div class="card-body">
+        <div>
+          <h3 class="col-title">Shareables</h3>
+          <p class="col-note">Start your visit with one, or make one your meal.</p>
+          <div class="item">
+            <div class="item-line"><span class="item-name">Tavern dip, classic</span><span class="leader"></span><span class="price">13</span></div>
+            <p>Artichoke spinach dip, served with pita.</p>
+          </div>
+          <div class="item">
+            <div class="item-line"><span class="item-name">Tavern dip, tavern style</span><span class="leader"></span><span class="price">15</span></div>
+            <p>Baked with jalape&ntilde;o &amp; crisp pepperoni.</p>
+          </div>
+          <div class="item">
+            <div class="item-line"><span class="item-name">Smoked salmon dip</span><span class="leader"></span><span class="price">18</span></div>
+            <p>Tavern &amp; salmon dip, served with pita, chips &amp; veggies.</p>
+          </div>
+          <div class="item">
+            <div class="item-line"><span class="item-name">Make It Make Sense Dip</span><span class="leader"></span><span class="price">13</span></div>
+            <p>A shareable tin of smokey queso &amp; bean dip, baked with Colorado sauce, fresh jalape&ntilde;o and bubbly cheese. Plenty of chips.</p>
+          </div>
+          <div class="item">
+            <div class="item-line"><span class="item-name">Wing It!!</span><span class="leader"></span><span class="price">13</span></div>
+            <p>Crispy bone-in chicken wings with veggies + ranch. Buffalo, BBQ or the seasonal pick.</p>
+          </div>
+          <div class="item">
+            <div class="item-line"><span class="item-name">Spuds! We Got Em'</span><span class="leader"></span><span class="price">10</span></div>
+            <p>Spuds to share with your pizza, with kickin' Coho sauce.</p>
+          </div>
+        </div>
+        <div>
+          <h3 class="col-title">Coho Creative pizzas</h3>
+          <p class="col-note">Tavern-style thin crust. <span class="tag">Vegan cheese available</span></p>
+          <div class="pizzas">
+            <div class="item"><div class="item-line"><span class="item-name">Hello, I Love You</span></div><p>House red sauce, whole milk mozz, Canadian bacon, fresh pineapple, crisp pepperoni, house chimichurri oil.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">Mama Maria</span></div><p>Garlic white sauce, smoked mozz, whole milk mozzarella, chicken, green olives + house chimi oil.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">The Scenic Byway</span></div><p>Red sauce, mozz, spinach, mushrooms, peppers, black olives, baked with feta and red onion, lemon olive oil drizzle.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">The Explore More</span></div><p>Zesty red sauce, whole milk mozz, pepperoni, beef, Italian sausage, fresh peppers, onions, olives.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">Ol' Red</span></div><p>Tangy Ol' Red Colorado-blend BBQ sauce, whole milk + smoked mozz, chicken, bacon, fresh pineapple + cilantro.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">Bordertown</span></div><p>House refried beans + Colorado sauce, smoked and whole milk mozz, beef, fresh jalape&ntilde;o, cilantro; topped after the bake with lettuce, tomato + crunchy chips.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">Road Trippin'</span></div><p>Wow, what a trip!! Starts slicked with garlic; ask us for the rest of the ride.</p></div>
+            <div class="item"><div class="item-line"><span class="item-name">The classics</span></div><p>Two-topping classics, plus whatever pizza feature is on this week.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="card-foot">
+        <span>Salads, wraps and garlic parmesan bread sticks too. Menu changes; ask what's on today.</span>
+        <a href="tel:+15418721743">Call (541) 872-1743 &rarr;</a>
+      </div>
+    </article>
+
+    <div class="board" id="soup">
+      <figure>
+        <img src="assets/homemade-chowder-cup.jpg" alt="Cup of creamy chowder on a tray at Coho Pizza Co. in Glide" width="900" height="900" loading="lazy" decoding="async">
+      </figure>
+      <div class="board-text">
+        <p class="eyebrow" style="color:#bcd6ea">Changes every few days</p>
+        <h3>A homemade soup on, and a pizza feature that rotates</h3>
+        <p>We post what's on to Facebook. A few from the last few weeks:</p>
+        <ul class="board-list">
+          <li><time datetime="2026-12-14">Dec 14</time><span>Pizza feature: The Uncle Buck</span></li>
+          <li><time datetime="2026-12-10">Dec 10</time><span>Soup: Mama Maria's Chicken Tortilla</span></li>
+          <li><time datetime="2026-12-03">Dec 3</time><span>Pizza feature: The Monte &middot; garlic white sauce, mozzarella, Canadian bacon, pepperoni, bacon, mushroom, tomato</span></li>
+          <li><time datetime="2026-12-02">Dec 2</time><span>Soup: Cream of Mushroom Chicken &amp; Wild Rice</span></li>
+          <li><time datetime="2026-12-01">Dec 1</time><span>Soup: Cabbage Patch Chili</span></li>
+        </ul>
+        <p style="margin:0">Today's soup? <a href="https://www.facebook.com/profile.php?id=100093304690104" target="_blank" rel="noopener">See our Facebook</a> or call.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="photos" aria-labelledby="photos-h">
+  <div class="wrap">
+    <div class="gal-head">
+      <div><p class="eyebrow">Out of the oven</p><h2 id="photos-h">Straight off our Facebook page</h2></div>
+      <p>Every photo here is one of ours.</p>
+    </div>
+    <div class="grid">
+      <figure><img src="assets/pepperoni-jalapeno-pizza-closeup.jpg" alt="Close-up of pepperoni and jalapeno pizza at Coho Pizza Co." width="900" height="900" loading="lazy" decoding="async"><figcaption>Pepperoni + jalape&ntilde;o</figcaption></figure>
+      <figure><img src="assets/cbr-pizza-chicken-bacon-ranch.jpg" alt="Chicken bacon ranch pizza with spinach and fresh tomato" width="900" height="900" loading="lazy" decoding="async"><figcaption>The CBR, Oct 2026</figcaption></figure>
+      <figure><img src="assets/cattlemen-pizza.jpg" alt="Cattlemen pizza with beef, mushrooms, peppers and onion" width="900" height="900" loading="lazy" decoding="async"><figcaption>The Cattlemen, Nov 2026</figcaption></figure>
+      <figure><img src="assets/red-onion-pepperoni-pizza.jpg" alt="Thin-crust pizza with pepperoni, red onion and jalapeno" width="900" height="900" loading="lazy" decoding="async"><figcaption>Pepperoni + red onion</figcaption></figure>
+      <figure><img src="assets/jalapeno-mushroom-pizza.jpg" alt="Pizza with jalapeno, mushroom and Canadian bacon" width="900" height="900" loading="lazy" decoding="async"><figcaption>Jalape&ntilde;o + mushroom</figcaption></figure>
+      <figure><img src="assets/pickle-pizza-with-ranch.jpg" alt="Pizza slice with dill pickle chips beside a cup of ranch" width="900" height="900" loading="lazy" decoding="async"><figcaption>Pickles, ranch on the side</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="reviews-h">
+  <div class="wrap rev-grid">
+    <div>
+      <p class="eyebrow">What people say</p>
+      <div class="score" aria-hidden="true">4.8</div>
+      <p class="score-sub">Google rating &middot; 157 reviews</p>
+      <h2 id="reviews-h">What customers wrote</h2>
+      <p style="margin-top:var(--s2)"><a class="text-link" href="https://search.google.com/local/writereview?placeid=ChIJ179dtRefxlQRvDbGbzfjnAM" target="_blank" rel="noopener">Been in? Leave us a Google review &rarr;</a></p>
+    </div>
+    <div class="quotes">
+      <blockquote>
+        <p>&ldquo;Great food and great service. Amazing pizza with specials every day including soup. We had our 50th anniversary party there and loved every minute of it.&rdquo;</p>
+        <cite>Kim B. &middot; Yelp review (via MapQuest), 2026</cite>
+      </blockquote>
+      <blockquote>
+        <p>&ldquo;Excellent pizza and service! The pizzas are unique and baked to your liking. My husband likes a VERY well done crust and it was done to his level of perfection. Try it! You won't be disappointed!&rdquo;</p>
+        <cite>Anita M. &middot; Yelp review (via MapQuest), 2026</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="place" aria-labelledby="place-h">
+  <div class="wrap place-grid">
+    <figure>
+      <img src="assets/window-decal-north-umpqua-view.jpg" alt="Coho Pizza Co. logo on the front window looking out on the North Umpqua Highway in Glide" width="1000" height="764" loading="lazy" decoding="async">
+      <figcaption>Our window, looking out on the North Umpqua Highway.</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">Old Town Glide</p>
+      <h2 id="place-h">On the highway, under the hills</h2>
+      <p style="margin-top:var(--s3)">Coho Pizza Co. opened in July 2023 in Old Town Glide.<br><span class="src">Roseburg Tracker, July 21, 2023</span></p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg><span>Dine in or take out, with porch and patio seating.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v6M8 4h8M6 8h12l-1 14H7z"/></svg><span>Limited bar.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Ordering to go? Call <a class="text-link" href="tel:+15418721743">(541) 872-1743</a> and it'll be ready when you pull in.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="eyebrow">Hours &amp; directions</p>
+      <h2 id="visit-h">Come hungry</h2>
+      <table class="hours" aria-label="Opening hours">
+        <tbody>
+          <tr data-d="1"><td>Monday</td><td>4:00 &ndash; 8:00 PM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 AM &ndash; 8:00 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 AM &ndash; 8:00 PM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 AM &ndash; 8:00 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 AM &ndash; 8:00 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 &ndash; 8:00 PM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 &ndash; 7:00 PM</td></tr>
+        </tbody>
+      </table>
+      <p style="color:#b8c7d4;font-size:.95rem">Holiday hours may vary. When in doubt, give us a call.</p>
+      <p class="addr"><strong>COHO PIZZA CO.</strong><br>20194 N Umpqua Hwy<br>Glide, OR 97443<br><a href="tel:+15418721743">(541) 872-1743</a></p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+15418721743"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call to order</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=COHO+PIZZA+CO&amp;destination_place_id=ChIJ179dtRefxlQRvDbGbzfjnAM" target="_blank" rel="noopener">Get directions</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map: Coho Pizza Co., 20194 N Umpqua Hwy, Glide, Oregon" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-123.0873%2C43.3030%2C-123.0673%2C43.3130&amp;layer=mapnik&amp;marker=43.307988%2C-123.0773189"></iframe>
+      <div class="map-cap"><span>Old Town Glide, on OR-138</span><a href="https://www.openstreetmap.org/?mlat=43.307988&amp;mlon=-123.0773189#map=16/43.307988/-123.0773189" target="_blank" rel="noopener">Larger map</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h3>Coho Pizza Co.</h3>
+        <p>Tavern-style thin-crust pizza in Glide, Oregon.</p>
+        <p>COHO PIZZA CO. &middot; 20194 N Umpqua Hwy, Glide, OR 97443 &middot; <a href="tel:+15418721743">(541) 872-1743</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Mon 4&ndash;8 PM</p><p>Tue&ndash;Fri 11 AM&ndash;8 PM</p><p>Sat 12&ndash;8 PM &middot; Sun 12&ndash;7 PM</p>
+      </div>
+      <div>
+        <h3>Follow along</h3>
+        <p><a href="https://www.facebook.com/profile.php?id=100093304690104" target="_blank" rel="noopener">Facebook</a></p>
+        <p><a href="https://www.instagram.com/cohopizzaco/" target="_blank" rel="noopener">Instagram @cohopizzaco</a></p>
+      </div>
+    </div>
+    <p class="fine">Menu items and prices are taken from our printed menu as photographed in late 2026 and can change. Call to confirm. Preview site by Falcon Web Studio.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-call" href="tel:+15418721743">Call to order</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=COHO+PIZZA+CO&amp;destination_place_id=ChIJ179dtRefxlQRvDbGbzfjnAM" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+(function(){
+  // Hours from the Google listing (Places GetPlace 2026-12-16), computed in Glide's time zone.
+  var H={0:[720,1140],1:[960,1200],2:[660,1200],3:[660,1200],4:[660,1200],5:[660,1200],6:[720,1200]};
+  var names=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  function fmt(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap}
+  try{
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday);
+    var mins=(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10);
+    var t=H[d],txt,open=false;
+    if(mins>=t[0]&&mins<t[1]){open=true;txt="Open now · until "+fmt(t[1])+" today"}
+    else if(mins<t[0]){txt="Closed now · opens "+fmt(t[0])+" today"}
+    else{var n=(d+1)%7;txt="Closed now · opens "+names[n]+" "+fmt(H[n][0])}
+    document.getElementById("todayText").textContent=txt+" (Pacific)";
+    if(open)document.getElementById("todayDot").classList.add("open");
+    var row=document.querySelector('.hours tr[data-d="'+d+'"]');if(row)row.classList.add("is-today");
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
