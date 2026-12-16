@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/spice-me-thai-half-moon-bay/sitemap.xml
