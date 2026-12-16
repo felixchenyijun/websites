@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/cafe-capistrano-half-moon-bay/sitemap.xml
