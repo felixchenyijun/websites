@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/wild-prairie-bakery-valley-city/sitemap.xml
