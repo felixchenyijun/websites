@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://falconwebstudio.com/websites/po-news-flagstaff-cafe-sheridan/sitemap.xml
